@@ -1,0 +1,1315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ONLINEQC.Prod_Entry_Save_Act">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/card"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/new_gradient">
+
+            <ImageView
+                android:id="@+id/arrow"
+                android:layout_width="50dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="5dp"
+                android:src="@drawable/baseline_keyboard_arrow_left_24"
+                android:tint="@color/white"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Production Entry"
+                android:gravity="center"
+                android:layout_marginTop="14dp"
+                android:textSize="20sp"
+                android:fontFamily="@font/poppins_semibold"
+                android:textColor="@color/white"
+                android:textStyle="bold"/>
+
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <ProgressBar
+                        android:id="@+id/progressBar"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_centerHorizontal="true"
+                        android:visibility="gone"/>
+
+                    <TextView
+                        android:id="@+id/prod_entry"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Prod Entry No"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/prod_entry_box"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/prod_entry"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp"
+                      android:hint="search here"
+                        />
+
+                    <TextView
+                        android:id="@+id/shift"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Shift"
+                        android:layout_below="@+id/prod_entry_box"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/shift_box"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/shift"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp"
+                        />
+
+                    <TextView
+                        android:id="@+id/jobcard"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="60dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_toRightOf="@+id/shift_box"
+                        android:fontFamily="sans-serif"
+                        android:text="Job Card No"
+                        android:layout_below="@+id/prod_entry_box"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/job_card_box"
+                        android:layout_width="200dp"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/shift"
+                        android:layout_marginStart="60dp"
+                        android:layout_toRightOf="@+id/shift_box"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:textSize="16sp"
+                        />
+
+                    <TextView
+                        android:id="@+id/dept"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Department"
+                        android:layout_below="@+id/job_card_box"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/dept_box"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/dept"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:textSize="16sp"
+                        />
+
+                    <TextView
+                        android:id="@+id/process"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="60dp"
+                        android:layout_toRightOf="@+id/dept_box"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Process"
+                        android:layout_below="@+id/job_card_box"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/process_box"
+                        android:layout_width="200dp"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/dept"
+                        android:layout_marginStart="60dp"
+                        android:layout_toRightOf="@+id/dept_box"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:textSize="16sp"
+                        />
+
+                    <TextView
+                        android:id="@+id/job_total"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="10dp"
+                        android:fontFamily="sans-serif"
+                        android:text=""
+                        android:layout_below="@+id/process_box"
+                        android:textColor="@color/black"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        android:id="@+id/job_pend"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="sans-serif"
+                        android:text=""
+                        android:layout_below="@+id/job_total"
+                        android:textColor="@color/black"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        android:id="@+id/job_produced"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="sans-serif"
+                        android:text=""
+                        android:layout_below="@+id/job_pend"
+                        android:textColor="@color/black"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        android:id="@+id/job_wastage"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="5dp"
+                        android:fontFamily="sans-serif"
+                        android:text=""
+                        android:layout_below="@+id/job_produced"
+                        android:textColor="@color/black"
+                        android:textSize="17sp" />
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/machine_card"
+                        android:layout_width="match_parent"
+                        android:layout_height="600dp"
+                        android:layout_margin="10dp"
+                        android:layout_below="@+id/job_wastage"
+                        android:elevation="3dp"
+                        app:cardCornerRadius="8dp"
+                        android:backgroundTint="#E8E7E7">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/mac_no"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:fontFamily="sans-serif"
+                                android:text="Machine No."
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/mac_no_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/mac_no"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:hint="search here"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/mac_station"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/mac_no_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Machine Station"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <TextView
+                                android:id="@+id/mac_station_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/mac_station"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/mac_name"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/mac_station_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Machine Name"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <TextView
+                                android:id="@+id/mac_name_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/mac_name"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/item"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/mac_name_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Item"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/item_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/item"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/item_desc"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/item_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Item Desc"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/item_desc_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/item_desc"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/proc_from"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/item_desc_box"
+                                android:fontFamily="sans-serif"
+                                android:text="ProcFrom"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/proc_from_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/proc_from"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/batch_card"
+                        android:layout_width="match_parent"
+                        android:layout_height="990dp"
+                        android:layout_margin="10dp"
+                        android:layout_below="@+id/machine_card"
+                        android:elevation="8dp"
+                        app:cardCornerRadius="10dp"
+                        android:backgroundTint="#E8E7E7">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/batch_no"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:fontFamily="sans-serif"
+                                android:text="BatchNo."
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/batch_no_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/batch_no"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:hint="search here"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/wire_size"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/batch_no_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Wire Size"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/wire_size_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/wire_size"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:hint="search here"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/wire_desc"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/wire_size_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Wire Desc"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <TextView
+                                android:id="@+id/wire_descbox"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/wire_desc"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/heat"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/wire_descbox"
+                                android:fontFamily="sans-serif"
+                                android:text="Heat No"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/heat_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/heat"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/prod_qty"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/heat_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Prod Qty"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <EditText
+                                android:id="@+id/prod_qty_box"
+                                android:layout_width="150dp"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/prod_qty"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="numberDecimal"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                            <Button
+                                android:id="@+id/update_btn"
+                                android:layout_width="150dp"
+                                android:layout_height="60dp"
+                                android:layout_below="@+id/prod_qty"
+                                android:layout_toRightOf="@+id/prod_qty_box"
+                                android:layout_marginStart="20dp"
+                                android:text="Enter"
+                                android:textColor="@color/white"
+                                android:textStyle="bold"
+                                android:background="@drawable/button_rounded_background"
+                                android:textSize="20sp"/>
+
+<!--                            <Button-->
+<!--                                android:id="@+id/save_btn"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:text="Save"-->
+<!--                                android:layout_below="@+id/opr_list"-->
+<!--                                android:layout_marginStart="140dp"-->
+<!--                                android:layout_marginEnd="140dp"-->
+<!--                                android:layout_marginTop="30dp"-->
+<!--                                android:textSize="18sp"-->
+<!--                                android:textColor="@color/white"-->
+<!--                                android:background="@drawable/button_rounded_background"-->
+<!--                                android:layout_marginBottom="10dp"/>-->
+
+                            <ProgressBar
+                                android:id="@+id/progressBar_prod"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@id/prod_qty"
+                                android:layout_toRightOf="@+id/prod_qty_box"
+                                android:layout_marginStart="50dp"
+                                android:visibility="gone"
+                                />
+
+                            <TextView
+                                android:id="@+id/uom"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/prod_qty_box"
+                                android:fontFamily="sans-serif"
+                                android:text="UOM"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/uom_box"
+                                android:layout_width="150dp"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/uom"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:textColor="@color/black"
+                                android:textSize="16sp"/>
+
+                            <Button
+                                android:id="@+id/uom_update_btn"
+                                android:layout_width="150dp"
+                                android:layout_height="60dp"
+                                android:layout_below="@+id/uom"
+                                android:layout_toRightOf="@+id/uom_box"
+                                android:layout_marginStart="30dp"
+                                android:text="Enter"
+                                android:visibility="gone"
+                                android:textColor="@color/white"
+                                android:background="@drawable/button_rounded_background"
+                                android:textStyle="bold"
+                                android:textSize="20sp"/>
+
+                            <ProgressBar
+                                android:id="@+id/progressBar_uom"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/uom"
+                                android:layout_toRightOf="@+id/uom_box"
+                                android:layout_marginStart="50dp"
+                                android:visibility="gone"
+                                />
+
+                            <TextView
+                                android:id="@+id/extended_qty"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/uom_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Extended Qty"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <TextView
+                                android:id="@+id/extended_qty_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/extended_qty"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:hint="0.00"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/org"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/extended_qty_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Original JobQty"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/org_job_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/org"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/produced_qty"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/org_job_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Produced Qty"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/produced_qty_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/produced_qty"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/bal_qty"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/produced_qty_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Balance Qty"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/bal_qty_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/bal_qty"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/opr_list"
+                        android:layout_width="match_parent"
+                        android:layout_height="1180dp"
+                        android:layout_margin="10dp"
+                        android:layout_below="@+id/batch_card"
+                        android:elevation="8dp"
+                        app:cardCornerRadius="10dp"
+                        android:backgroundTint="#E8E7E7">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/operator"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:fontFamily="sans-serif"
+                                android:text="Operator"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/operator_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/operator"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:hint="search here"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/time_from"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/operator_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Time From"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <TextView
+                                android:id="@+id/time_from_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/time_from"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/time_to"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/time_from_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Time To"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <TextView
+                                android:id="@+id/time_to_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/time_to"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/rm_qty"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/time_to_box"
+                                android:fontFamily="sans-serif"
+                                android:text="RM Qty"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/rm_qty_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/rm_qty"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/rm_uom"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/rm_qty_box"
+                                android:fontFamily="sans-serif"
+                                android:text="RM UOM"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <TextView
+                                android:id="@+id/rm_uom_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/rm_uom"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/xtra_wstg"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/rm_uom_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Extra Wstg"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/xtra_wstg_box"
+                                android:layout_width="150dp"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/xtra_wstg"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="numberDecimal"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                            <Button
+                                android:id="@+id/update_xtra_wstg_btn"
+                                android:layout_width="150dp"
+                                android:layout_height="60dp"
+                                android:layout_below="@+id/xtra_wstg"
+                                android:layout_toRightOf="@+id/xtra_wstg_box"
+                                android:layout_marginStart="20dp"
+                                android:text="Enter"
+                                android:background="@drawable/button_rounded_background"
+                                android:visibility="gone"
+                                android:inputType="numberDecimal"
+                                android:textColor="@color/white"
+                                android:textStyle="bold"
+                                android:textSize="20sp"/>
+
+                            <ProgressBar
+                                android:id="@+id/wstg_progressbar"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/xtra_wstg"
+                                android:layout_toRightOf="@+id/xtra_wstg_box"
+                                android:layout_marginStart="40dp"
+                                android:visibility="gone"/>
+
+                            <TextView
+                                android:id="@+id/ewstg_uom"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/xtra_wstg_box"
+                                android:fontFamily="sans-serif"
+                                android:text="E.Wstg UOM"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/ewstg_uom_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/ewstg_uom"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/system_wstg"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/ewstg_uom_box"
+                                android:fontFamily="sans-serif"
+                                android:text="System Wastage"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/system_wstg_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/system_wstg"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/s_wstg_uom"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/system_wstg_box"
+                                android:fontFamily="sans-serif"
+                                android:text="S.Wstg UOM"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/s_wstg_uom_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/s_wstg_uom"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/target"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/s_wstg_uom_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Target"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/target_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/target"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/diff"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/target_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Difference"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/diff_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/diff"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp"
+                                />
+
+                            <TextView
+                                android:id="@+id/remarks"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_below="@+id/diff_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Remarks"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/remarks_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/remarks"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp"
+                                />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <Button
+                        android:id="@+id/save_btn"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Save"
+                        android:layout_below="@+id/opr_list"
+                        android:layout_marginStart="140dp"
+                        android:layout_marginEnd="140dp"
+                        android:layout_marginTop="30dp"
+                        android:textSize="18sp"
+                        android:textColor="@color/white"
+                        android:background="@drawable/button_rounded_background"
+                        android:layout_marginBottom="10dp"/>
+
+                    <ProgressBar
+                        android:id="@+id/progressBar_save"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/opr_list"
+                        android:layout_centerInParent="true"
+                        android:layout_marginTop="30dp"
+                        android:visibility="gone"/>
+
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </LinearLayout>
+
+</ScrollView>

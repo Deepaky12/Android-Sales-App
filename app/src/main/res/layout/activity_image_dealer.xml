@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Activity.ImageDealerActivity">
+
+    <ImageView
+        android:id="@+id/preview_image_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scaleType="fitCenter"
+        android:contentDescription="Image Preview" />
+
+<!--    &lt;!&ndash; Thumbnails (Horizontal ScrollView) &ndash;&gt;-->
+<!--    <HorizontalScrollView-->
+<!--        android:id="@+id/thumbnail_scroll_view"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="80dp"-->
+<!--        android:layout_below="@id/preview_image_view"-->
+<!--        android:layout_marginTop="10dp">-->
+
+<!--        <LinearLayout-->
+<!--            android:id="@+id/thumbnail_layout"-->
+<!--            android:orientation="horizontal"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="match_parent" />-->
+<!--    </HorizontalScrollView>-->
+
+<!--    &lt;!&ndash; Image Count TextView &ndash;&gt;-->
+<!--    <TextView-->
+<!--        android:id="@+id/image_count_text"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_below="@id/thumbnail_scroll_view"-->
+<!--        android:layout_marginTop="10dp"-->
+<!--        android:layout_marginBottom="20dp"-->
+<!--        android:text="fd"-->
+<!--        android:textSize="16sp" />-->
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/deleteButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_rounded_background"
+            android:text="Delete" />
+
+        <Button
+            android:id="@+id/next_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@+id/deleteButton"
+            android:layout_marginStart="10dp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_rounded_background"
+            android:text="Next" />
+
+        <Button
+            android:id="@+id/exitButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Exit"
+            android:layout_toRightOf="@+id/next_button"
+            android:layout_marginStart="10dp"
+            android:textColor="@color/white"
+            android:background="@drawable/button_rounded_background"
+            android:layout_gravity="center" /> <!-- Adjust layout attributes as needed -->
+
+    </RelativeLayout>
+
+</LinearLayout>

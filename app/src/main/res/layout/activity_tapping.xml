@@ -1,0 +1,2396 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ONLINEQC.Tapping_Activity">
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <RelativeLayout
+                        android:id="@+id/card"
+                        android:layout_width="match_parent"
+                        android:layout_height="60dp"
+                        android:background="@drawable/qcgradient">
+
+                        <ImageView
+                            android:id="@+id/arrow"
+                            android:layout_width="50dp"
+                            android:layout_height="40dp"
+                            android:layout_marginStart="5dp"
+                            android:src="@drawable/baseline_keyboard_arrow_left_24"
+                            android:tint="@color/blue"
+                            android:layout_marginTop="10dp"/>
+
+                        <TextView
+                            android:id="@+id/forging_text"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:text="TAPPING"
+                            android:gravity="center"
+                            android:layout_marginTop="14dp"
+                            android:textSize="20sp"
+                            android:fontFamily="@font/poppins_semibold"
+                            android:textColor="@color/blue"
+                            android:textStyle="bold"/>
+
+                    </RelativeLayout>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cards"
+                        android:layout_width="match_parent"
+                        android:layout_height="420dp"
+                        android:layout_below="@+id/card"
+                        android:layout_margin="10dp"
+                        android:elevation="8dp"
+                        app:cardElevation="5dp"
+                        app:cardCornerRadius="10dp"
+                        android:backgroundTint="#F6F5F5">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/fill_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Fill The Details"
+                                android:layout_marginStart="10dp"
+                                android:textColor="@color/black"
+                                android:textSize="20sp"
+                                android:fontFamily="@font/poppins_semibold"/>
+
+                            <TextView
+                                android:id="@+id/certificate_no"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text=""
+                                android:gravity="center"
+                                android:textColor="@color/black"
+                                android:layout_toRightOf="@+id/fill_text"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:layout_marginTop="3dp"
+                                android:layout_marginStart="20dp"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/deptid"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text=""
+                                android:layout_marginStart="10dp"
+                                android:textColor="@color/black"
+                                android:layout_marginTop="10dp"
+                                android:layout_below="@+id/certificate_no"
+                                android:textSize="16sp"
+                                android:fontFamily="@font/poppins_regular"/>
+
+                            <TextView
+                                android:id="@+id/process"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text=""
+                                android:layout_marginStart="15dp"
+                                android:textColor="@color/black"
+                                android:layout_below="@+id/certificate_no"
+                                android:layout_toRightOf="@+id/deptid"
+                                android:layout_marginTop="10dp"
+                                android:textSize="16sp"
+                                android:fontFamily="@font/poppins_regular"/>
+
+                            <!--                        <TextView-->
+                            <!--                            android:id="@+id/rev_no_text"-->
+                            <!--                            android:layout_width="wrap_content"-->
+                            <!--                            android:layout_height="wrap_content"-->
+                            <!--                            android:text="Rev:"-->
+                            <!--                            android:gravity="center"-->
+                            <!--                            android:textColor="@color/black"-->
+                            <!--                            android:layout_toRightOf="@+id/certificate_no"-->
+                            <!--                            android:layout_marginTop="3dp"-->
+                            <!--                            android:layout_marginStart="20dp"-->
+                            <!--                            android:textSize="17sp" />-->
+
+                            <TextView
+                                android:id="@+id/rev_no"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text=""
+                                android:gravity="center"
+                                android:textColor="@color/black"
+                                android:layout_toRightOf="@+id/certificate_no"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:layout_marginTop="3dp"
+                                android:layout_marginStart="10dp"
+                                android:textSize="17sp" />
+
+                            <!--                        <TextView-->
+                            <!--                            android:id="@+id/rev_date_text"-->
+                            <!--                            android:layout_width="wrap_content"-->
+                            <!--                            android:layout_height="wrap_content"-->
+                            <!--                            android:text="Dt:"-->
+                            <!--                            android:gravity="center"-->
+                            <!--                            android:textColor="@color/black"-->
+                            <!--                            android:layout_below="@+id/certificate_no"-->
+                            <!--                            android:layout_toRightOf="@+id/fill_text"-->
+                            <!--                            android:layout_marginTop="3dp"-->
+                            <!--                            android:layout_marginStart="20dp"-->
+                            <!--                            android:textSize="17sp" />-->
+
+                            <!--                        <TextView-->
+                            <!--                            android:id="@+id/rev_date"-->
+                            <!--                            android:layout_width="wrap_content"-->
+                            <!--                            android:layout_height="wrap_content"-->
+                            <!--                            android:textColor="@color/black"-->
+                            <!--                            android:layout_below="@+id/certificate_no"-->
+                            <!--                            android:layout_toRightOf="@+id/rev_date_text"-->
+                            <!--                            android:fontFamily="@font/poppins_semibold"-->
+                            <!--                            android:layout_marginTop="3dp"-->
+                            <!--                            android:layout_marginStart="5dp"-->
+                            <!--                            android:textSize="17sp" />-->
+
+                            <TextView
+                                android:id="@+id/date"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Date:"
+                                android:layout_below="@+id/deptid"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="10dp"
+                                android:textColor="@color/black"
+                                android:textSize="18sp"
+                                android:fontFamily="@font/poppins_semibold"/>
+
+                            <TextView
+                                android:id="@+id/date_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text=""
+                                android:layout_toRightOf="@+id/date"
+                                android:layout_below="@+id/deptid"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="10dp"
+                                android:textSize="18sp" />
+
+                            <Button
+                                android:id="@+id/click"
+                                android:layout_width="150dp"
+                                android:layout_height="35dp"
+                                android:layout_below="@+id/deptid"
+                                android:layout_toRightOf="@+id/date_text"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginStart="10dp"
+                                android:layout_centerInParent="true"
+                                android:text="View Drawing"
+                                android:background="@drawable/qcbtn"
+                                android:textColor="@color/white"
+                                android:textStyle="bold"
+                                android:textSize="18sp"/>
+
+                            <ImageView
+                                android:id="@+id/imageViews"
+                                android:layout_width="match_parent"
+                                android:layout_height="300dp"
+                                android:layout_marginTop="50dp"
+                                android:layout_below="@+id/click"
+                                android:visibility="gone"
+                                />
+
+                            <ImageView
+                                android:id="@+id/cancelImage"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_alignParentTop="true"
+                                android:layout_alignParentEnd="true"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginEnd="20dp"
+                                android:src="@android:drawable/ic_menu_close_clear_cancel"
+                                android:visibility="gone" /> <!-- Initially hidden -->
+
+                            <TextView
+                                android:id="@+id/entry_no"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_below="@+id/imageViews"
+                                android:fontFamily="sans-serif"
+                                android:text="Entry No:"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/entry_no_text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_below="@+id/imageViews"
+                                android:layout_toRightOf="@+id/entry_no"
+                                android:fontFamily="sans-serif"
+                                android:text="NEWENTRY"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/select_time"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/click"
+                                android:layout_alignParentEnd="true"
+                                android:layout_marginStart="40dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="20dp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:visibility="gone"
+                                android:textColorHint="@color/grey"
+                                android:textSize="15sp" />
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/customer_care"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="8dp"-->
+<!--                                android:layout_below="@+id/Item_name_box"-->
+<!--                                android:fontFamily="sans-serif"-->
+<!--                                android:text="Machine Name &amp; No."-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textSize="17sp" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/machine_descs"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="10dp"-->
+<!--                                android:layout_below="@+id/Item_name_box"-->
+<!--                                android:layout_toRightOf="@+id/customer_care"-->
+<!--                                android:fontFamily="sans-serif"-->
+<!--                                android:text=""-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textSize="17sp" />-->
+
+<!--                            <AutoCompleteTextView-->
+<!--                                android:id="@+id/machine_no"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="40dp"-->
+<!--                                android:layout_below="@+id/customer_care"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="8dp"-->
+<!--                                android:layout_marginEnd="10dp"-->
+<!--                                android:background="@drawable/card_edit_black_round_8"-->
+<!--                                android:fontFamily="@font/poppins_regular"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:hint="Select Machine No or Name"-->
+<!--                                android:inputType="text"-->
+<!--                                android:paddingHorizontal="12dp"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textColorHint="@color/grey"-->
+<!--                                android:textSize="15sp" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/oprator_name"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="10dp"-->
+<!--                                android:layout_below="@+id/machine_no"-->
+<!--                                android:fontFamily="sans-serif"-->
+<!--                                android:text="Operator Name"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textSize="17sp" />-->
+
+<!--                            <AutoCompleteTextView-->
+<!--                                android:id="@+id/operator_name_box"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="40dp"-->
+<!--                                android:layout_below="@+id/oprator_name"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="8dp"-->
+<!--                                android:layout_marginEnd="10dp"-->
+<!--                                android:background="@drawable/card_edit_black_round_8"-->
+<!--                                android:fontFamily="@font/poppins_regular"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:hint="Type Operator Name"-->
+<!--                                android:inputType="text"-->
+<!--                                android:paddingHorizontal="12dp"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textColorHint="@color/grey"-->
+<!--                                android:textSize="15sp" />-->
+
+                            <TextView
+                                android:id="@+id/work_order_no"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="30dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_toRightOf="@+id/entry_no_text"
+                                android:layout_below="@+id/imageViews"
+                                android:fontFamily="sans-serif"
+                                android:text="Job Card No:"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/work_order_no_box"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/work_order_no"
+                                android:layout_toRightOf="@+id/entry_no_text"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginStart="20dp"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:gravity="center_vertical"
+                                android:hint=""
+                                android:inputType="text"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="15sp" />
+
+                            <TextView
+                                android:id="@+id/Item"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_below="@+id/work_order_no_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Item No. and Name:"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/Item_box"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/work_order_no_box"
+                                android:layout_toRightOf="@+id/Item"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="13dp"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:hint=""
+                                android:inputType="text"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="15sp" />
+
+                            <TextView
+                                android:id="@+id/Item_name_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/Item_box"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="5dp"
+                                android:fontFamily="@font/poppins_semibold"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="15sp"
+                                android:maxLines="5"
+                                android:ellipsize="none"
+                                android:gravity="start|top"
+                                android:scrollHorizontally="false"
+                                android:singleLine="false"
+                                android:lineSpacingExtra="4dp" />
+
+                            <TextView
+                                android:id="@+id/customer_care"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_below="@+id/Item_name_box"
+                                android:fontFamily="sans-serif"
+                                android:text="Machine Name &amp; No."
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <TextView
+                                android:id="@+id/machine_descs"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_below="@+id/Item_name_box"
+                                android:layout_toRightOf="@+id/customer_care"
+                                android:fontFamily="sans-serif"
+                                android:text=""
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <AutoCompleteTextView
+                                android:id="@+id/machine_no"
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:layout_below="@+id/customer_care"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:hint="Select Machine No or Name"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="15sp" />
+
+                            <TextView
+                                android:id="@+id/grade"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_below="@+id/machine_no"
+                                android:fontFamily="sans-serif"
+                                android:text="Grade"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <EditText
+                                android:id="@+id/grade_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="40dp"
+                                android:layout_below="@+id/grade"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_marginTop="5dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp" />
+
+                            <!--                            <TextView-->
+<!--                                android:id="@+id/Item"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="10dp"-->
+<!--                                android:layout_below="@+id/work_order_no_box"-->
+<!--                                android:fontFamily="sans-serif"-->
+<!--                                android:text="Item No. and Name:"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textSize="17sp" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/Item_box"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_below="@+id/work_order_no_box"-->
+<!--                                android:layout_toRightOf="@+id/Item"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="13dp"-->
+<!--                                android:fontFamily="@font/poppins_semibold"-->
+<!--                                android:hint=""-->
+<!--                                android:inputType="text"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textColorHint="@color/grey"-->
+<!--                                android:textSize="15sp" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/Item_name_box"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_below="@+id/Item_box"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="5dp"-->
+<!--                                android:fontFamily="@font/poppins_semibold"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textColorHint="@color/grey"-->
+<!--                                android:textSize="15sp"-->
+<!--                                android:maxLines="5"-->
+<!--                                android:ellipsize="none"-->
+<!--                                android:gravity="start|top"-->
+<!--                                android:scrollHorizontally="false"-->
+<!--                                android:singleLine="false"-->
+<!--                                android:lineSpacingExtra="4dp" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/heat_no"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_below="@+id/marking_box"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="10dp"-->
+<!--                                android:layout_marginEnd="27dp"-->
+<!--                                android:fontFamily="sans-serif"-->
+<!--                                android:text="Heat No"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textSize="17sp" />-->
+
+<!--                            <EditText-->
+<!--                                android:id="@+id/heat_no_box"-->
+<!--                                android:layout_width="160dp"-->
+<!--                                android:layout_height="40dp"-->
+<!--                                android:layout_below="@+id/heat_no"-->
+<!--                                android:layout_marginTop="5dp"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:background="@drawable/card_edit_black_round_8"-->
+<!--                                android:fontFamily="@font/poppins_regular"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:inputType="text"-->
+<!--                                android:paddingHorizontal="12dp"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textColorHint="@color/grey"-->
+<!--                                android:textSize="16sp" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/grade"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="72dp"-->
+<!--                                android:layout_marginTop="10dp"-->
+<!--                                android:layout_toRightOf="@+id/heat_no_box"-->
+<!--                                android:layout_below="@+id/marking_box"-->
+<!--                                android:fontFamily="sans-serif"-->
+<!--                                android:text="Grade"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textSize="17sp" />-->
+
+<!--                            <EditText-->
+<!--                                android:id="@+id/grade_box"-->
+<!--                                android:layout_width="120dp"-->
+<!--                                android:layout_height="40dp"-->
+<!--                                android:layout_below="@+id/grade"-->
+<!--                                android:layout_marginStart="70dp"-->
+<!--                                android:layout_marginTop="5dp"-->
+<!--                                android:layout_toRightOf="@+id/heat_no_box"-->
+<!--                                android:layout_marginEnd="10dp"-->
+<!--                                android:background="@drawable/card_edit_black_round_8"-->
+<!--                                android:fontFamily="@font/poppins_regular"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:inputType="text"-->
+<!--                                android:paddingHorizontal="12dp"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textColorHint="@color/grey"-->
+<!--                                android:textSize="16sp" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/prod_type"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_below="@+id/grade_box"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="10dp"-->
+<!--                                android:layout_marginEnd="27dp"-->
+<!--                                android:fontFamily="sans-serif"-->
+<!--                                android:text="Prod Type"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textSize="17sp" />-->
+
+<!--                            <EditText-->
+<!--                                android:id="@+id/prod_type_box"-->
+<!--                                android:layout_width="160dp"-->
+<!--                                android:layout_height="40dp"-->
+<!--                                android:layout_below="@+id/prod_type"-->
+<!--                                android:layout_marginTop="5dp"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:background="@drawable/card_edit_black_round_8"-->
+<!--                                android:fontFamily="@font/poppins_regular"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:inputType="text"-->
+<!--                                android:paddingHorizontal="12dp"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textColorHint="@color/grey"-->
+<!--                                android:textSize="16sp" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/party_id"-->
+<!--                                android:layout_width="wrap_content"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="72dp"-->
+<!--                                android:layout_marginTop="10dp"-->
+<!--                                android:layout_toRightOf="@+id/heat_no_box"-->
+<!--                                android:layout_below="@+id/grade_box"-->
+<!--                                android:fontFamily="sans-serif"-->
+<!--                                android:text="Party ID"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textSize="17sp" />-->
+
+<!--                            <EditText-->
+<!--                                android:id="@+id/party_id_box"-->
+<!--                                android:layout_width="120dp"-->
+<!--                                android:layout_height="40dp"-->
+<!--                                android:layout_below="@+id/party_id"-->
+<!--                                android:layout_marginStart="70dp"-->
+<!--                                android:layout_marginTop="5dp"-->
+<!--                                android:layout_toRightOf="@+id/heat_no_box"-->
+<!--                                android:layout_marginEnd="10dp"-->
+<!--                                android:background="@drawable/card_edit_black_round_8"-->
+<!--                                android:fontFamily="@font/poppins_regular"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:inputType="text"-->
+<!--                                android:paddingHorizontal="12dp"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textColorHint="@color/grey"-->
+<!--                                android:textSize="16sp" />-->
+
+                            <!--                        <TextView-->
+                            <!--                            android:id="@+id/size_len"-->
+                            <!--                            android:layout_width="match_parent"-->
+                            <!--                            android:layout_height="wrap_content"-->
+                            <!--                            android:layout_marginStart="10dp"-->
+                            <!--                            android:layout_marginTop="10dp"-->
+                            <!--                            android:layout_below="@+id/grade_box"-->
+                            <!--                            android:fontFamily="sans-serif"-->
+                            <!--                            android:text="Size x Length"-->
+                            <!--                            android:textColor="@color/black"-->
+                            <!--                            android:textSize="17sp" />-->
+
+                            <!--                        <AutoCompleteTextView-->
+                            <!--                            android:id="@+id/size_len_box"-->
+                            <!--                            android:layout_width="match_parent"-->
+                            <!--                            android:layout_height="40dp"-->
+                            <!--                            android:layout_below="@+id/size_len"-->
+                            <!--                            android:layout_marginStart="10dp"-->
+                            <!--                            android:layout_marginTop="8dp"-->
+                            <!--                            android:layout_marginEnd="10dp"-->
+                            <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                            <!--                            android:fontFamily="@font/poppins_regular"-->
+                            <!--                            android:gravity="center_vertical"-->
+                            <!--                            android:hint="Type SizexLength"-->
+                            <!--                            android:inputType="text"-->
+                            <!--                            android:paddingHorizontal="12dp"-->
+                            <!--                            android:textColor="@color/black"-->
+                            <!--                            android:textColorHint="@color/grey"-->
+                            <!--                            android:textSize="15sp" />-->
+
+<!--                            <TextView-->
+<!--                                android:id="@+id/marking"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="wrap_content"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="10dp"-->
+<!--                                android:layout_below="@+id/operator_name_box"-->
+<!--                                android:fontFamily="sans-serif"-->
+<!--                                android:text="Marking"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textSize="17sp" />-->
+
+<!--                            <AutoCompleteTextView-->
+<!--                                android:id="@+id/marking_box"-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="40dp"-->
+<!--                                android:layout_below="@+id/marking"-->
+<!--                                android:layout_marginStart="10dp"-->
+<!--                                android:layout_marginTop="8dp"-->
+<!--                                android:layout_marginEnd="10dp"-->
+<!--                                android:background="@drawable/card_edit_black_round_8"-->
+<!--                                android:fontFamily="@font/poppins_regular"-->
+<!--                                android:gravity="center_vertical"-->
+<!--                                android:hint="Type Marking"-->
+<!--                                android:inputType="text"-->
+<!--                                android:paddingHorizontal="12dp"-->
+<!--                                android:textColor="@color/black"-->
+<!--                                android:textColorHint="@color/grey"-->
+<!--                                android:textSize="15sp" />-->
+
+                            <!--                        <TextView-->
+                            <!--                            android:id="@+id/heat_no"-->
+                            <!--                            android:layout_width="match_parent"-->
+                            <!--                            android:layout_height="wrap_content"-->
+                            <!--                            android:layout_marginStart="10dp"-->
+                            <!--                            android:layout_marginTop="10dp"-->
+                            <!--                            android:layout_below="@+id/qty_box"-->
+                            <!--                            android:fontFamily="sans-serif"-->
+                            <!--                            android:text="Heat No"-->
+                            <!--                            android:textColor="@color/black"-->
+                            <!--                            android:textSize="17sp" />-->
+
+                            <!--                        <AutoCompleteTextView-->
+                            <!--                            android:id="@+id/heat_no_box"-->
+                            <!--                            android:layout_width="match_parent"-->
+                            <!--                            android:layout_height="40dp"-->
+                            <!--                            android:layout_below="@+id/heat_no"-->
+                            <!--                            android:layout_marginStart="10dp"-->
+                            <!--                            android:layout_marginTop="8dp"-->
+                            <!--                            android:layout_marginEnd="10dp"-->
+                            <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                            <!--                            android:fontFamily="@font/poppins_regular"-->
+                            <!--                            android:gravity="center_vertical"-->
+                            <!--                            android:inputType="text"-->
+                            <!--                            android:paddingHorizontal="12dp"-->
+                            <!--                            android:hint="Type Heat No"-->
+                            <!--                            android:textColor="@color/black"-->
+                            <!--                            android:textColorHint="@color/grey"-->
+                            <!--                            android:textSize="15sp" />-->
+
+                            <!--                        <TextView-->
+                            <!--                            android:id="@+id/standard"-->
+                            <!--                            android:layout_width="match_parent"-->
+                            <!--                            android:layout_height="wrap_content"-->
+                            <!--                            android:layout_marginStart="10dp"-->
+                            <!--                            android:layout_marginTop="10dp"-->
+                            <!--                            android:layout_below="@+id/heat_no_box"-->
+                            <!--                            android:fontFamily="sans-serif"-->
+                            <!--                            android:text="Standard"-->
+                            <!--                            android:textColor="@color/black"-->
+                            <!--                            android:textSize="17sp" />-->
+
+                            <!--                        <AutoCompleteTextView-->
+                            <!--                            android:id="@+id/standard_box"-->
+                            <!--                            android:layout_width="match_parent"-->
+                            <!--                            android:layout_height="40dp"-->
+                            <!--                            android:layout_below="@+id/standard"-->
+                            <!--                            android:layout_marginStart="10dp"-->
+                            <!--                            android:layout_marginTop="8dp"-->
+                            <!--                            android:layout_marginEnd="10dp"-->
+                            <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                            <!--                            android:fontFamily="@font/poppins_regular"-->
+                            <!--                            android:gravity="center_vertical"-->
+                            <!--                            android:hint="Type Standard"-->
+                            <!--                            android:inputType="text"-->
+                            <!--                            android:paddingHorizontal="12dp"-->
+                            <!--                            android:textColor="@color/black"-->
+                            <!--                            android:textColorHint="@color/grey"-->
+                            <!--                            android:textSize="15sp" />-->
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <TextView
+                        android:id="@+id/special_req"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="30dp"
+                        android:layout_below="@+id/cards"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:textColor="@color/blue"
+                        android:textStyle="bold"
+                        android:textSize="18sp" />
+
+                    <TextView
+                        android:id="@+id/image_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="8dp"
+                        android:text="Image Uploading"
+                        android:layout_below="@+id/special_req"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:textColor="@color/black"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        android:id="@+id/opt"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="(Opt)"
+                        android:layout_below="@+id/special_req"
+                        android:layout_toRightOf="@+id/image_text"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:textColor="@color/red"
+                        android:textStyle="bold"
+                        android:textSize="17sp" />
+
+                    <ImageView
+                        android:id="@+id/add_cust_image"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_below="@+id/special_req"
+                        android:layout_toRightOf="@+id/opt"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="5dp"
+                        android:src="@drawable/add" />
+
+                    <ImageView
+                        android:id="@+id/imageView"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="7dp"
+                        android:layout_below="@+id/special_req"
+                        android:layout_toRightOf="@+id/add_cust_image"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:src="@drawable/photo" />
+
+                    <ImageView
+                        android:id="@+id/preview_photo"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_below="@+id/special_req"
+                        android:layout_toRightOf="@+id/imageView"
+                        android:layout_marginStart="7dp"
+                        android:src="@drawable/preview" />
+
+                    <TextView
+                        android:id="@+id/texts"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/preview_photo"
+                        android:gravity="center"
+                        android:text="" />
+
+                    <ImageView
+                        android:id="@+id/addRowImage"
+                        android:layout_width="25dp"
+                        android:layout_height="25dp"
+                        android:src="@drawable/sheet"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_below="@+id/texts"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Invoice Details"
+                        android:textColor="@color/black"
+                        android:textSize="17sp" />
+
+                    <ImageView
+                        android:id="@+id/deleteRowImage"
+                        android:layout_width="25dp"
+                        android:layout_height="25dp"
+                        android:src="@drawable/delete"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="13dp"
+                        android:layout_below="@+id/texts"
+                        android:layout_toRightOf="@+id/addRowImage"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:text="Invoice Details"
+                        android:textColor="@color/black"
+                        android:textSize="17sp" />
+
+                    <TextView
+                        android:id="@+id/measured"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="12dp"
+                        android:layout_below="@+id/texts"
+                        android:fontFamily="@font/poppins_semibold"
+                        android:layout_toRightOf="@+id/deleteRowImage"
+                        android:text="Observations"
+                        android:textColor="@color/black"
+                        android:textSize="17sp" />
+
+                    <!--                <TextView-->
+                    <!--                    android:id="@+id/current_time"-->
+                    <!--                    android:layout_width="wrap_content"-->
+                    <!--                    android:layout_height="wrap_content"-->
+                    <!--                    android:layout_marginStart="10dp"-->
+                    <!--                    android:layout_marginTop="12dp"-->
+                    <!--                    android:layout_below="@+id/cards"-->
+                    <!--                    android:layout_toRightOf="@+id/measured"-->
+                    <!--                    android:fontFamily="sans-serif"-->
+                    <!--                    android:text=""-->
+                    <!--                    android:textColor="@color/black"-->
+                    <!--                    android:textSize="17sp" />-->
+
+                    <ImageView
+                        android:id="@+id/add_image"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="8dp"
+                        android:layout_marginStart="20dp"
+                        android:layout_below="@+id/texts"
+                        android:layout_toRightOf="@+id/measured"
+                        android:src="@drawable/add" />
+
+                    <ImageView
+                        android:id="@+id/invoice_btn"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_below="@+id/texts"
+                        android:layout_marginTop="8dp"
+                        android:layout_toRightOf="@+id/add_image"
+                        android:src="@drawable/open_list" />
+
+                    <LinearLayout
+                        android:id="@+id/bolt_screw_hori"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:layout_below="@+id/invoice_btn"
+                        android:layout_margin="5dp">
+
+                        <!-- Scrollable Table Layout -->
+                        <HorizontalScrollView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                            <TableLayout
+                                android:id="@+id/tableLayout"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:stretchColumns="*"
+                                android:divider="@android:color/black"
+                                android:showDividers="middle">
+
+                                <!-- Table Header Row (Hardcoded in XML) -->
+                                <TableRow>
+                                    <TextView
+                                        android:text="SrNo"
+                                        android:padding="8dp"
+                                        android:background="@drawable/border_style"
+                                        android:textStyle="bold"
+                                        android:textColor="@color/black"/>
+<!--                                    <TextView-->
+<!--                                        android:text="M/C NO"-->
+<!--                                        android:padding="8dp"-->
+<!--                                        android:background="@drawable/border_style"-->
+<!--                                        android:textStyle="bold"-->
+<!--                                        android:textColor="@color/black"/>-->
+<!--                                    <TextView-->
+<!--                                        android:text="Item Desc"-->
+<!--                                        android:padding="8dp"-->
+<!--                                        android:background="@drawable/border_style"-->
+<!--                                        android:textStyle="bold"-->
+<!--                                        android:textColor="@color/black"/>-->
+<!--                                    <TextView-->
+<!--                                        android:text="Grade"-->
+<!--                                        android:padding="8dp"-->
+<!--                                        android:background="@drawable/border_style"-->
+<!--                                        android:textStyle="bold"-->
+<!--                                        android:textColor="@color/black"/>-->
+                                    <TextView
+                                        android:text="Go"
+                                        android:padding="8dp"
+                                        android:background="@drawable/border_style"
+                                        android:textStyle="bold"
+                                        android:textColor="@color/black"/>
+                                    <!--                                <TextView-->
+                                    <!--                                    android:text="ActMin"-->
+                                    <!--                                    android:padding="8dp"-->
+                                    <!--                                    android:background="@drawable/border_style" />-->
+                                    <TextView
+                                        android:text="NoGo"
+                                        android:padding="8dp"
+                                        android:background="@drawable/border_style"
+                                        android:textStyle="bold"
+                                        android:textColor="@color/black"/>
+                                    <TextView
+                                        android:text="Length"
+                                        android:padding="8dp"
+                                        android:background="@drawable/border_style"
+                                        android:textStyle="bold"
+                                        android:textColor="@color/black"/>
+                                    <TextView
+                                        android:text="Time"
+                                        android:padding="8dp"
+                                        android:background="@drawable/border_style"
+                                        android:textStyle="bold"
+                                        android:textColor="@color/black"/>
+                                    <TextView
+                                        android:text="Remarks"
+                                        android:padding="8dp"
+                                        android:background="@drawable/border_style"
+                                        android:textStyle="bold"
+                                        android:textColor="@color/black"/>
+<!--                                    <TextView-->
+<!--                                        android:text="Remark"-->
+<!--                                        android:padding="8dp"-->
+<!--                                        android:background="@drawable/border_style"-->
+<!--                                        android:textStyle="bold"-->
+<!--                                        android:textColor="@color/black"/>-->
+<!--                                    <TextView-->
+<!--                                        android:text="Time"-->
+<!--                                        android:padding="8dp"-->
+<!--                                        android:background="@drawable/border_style"-->
+<!--                                        android:textStyle="bold"-->
+<!--                                        android:textColor="@color/black"/>-->
+                                </TableRow>
+
+                            </TableLayout>
+                        </HorizontalScrollView>
+
+                        <!--                    &lt;!&ndash; Time Picker and Other Input Fields &ndash;&gt;-->
+                        <!--                    <LinearLayout-->
+                        <!--                        android:layout_width="match_parent"-->
+                        <!--                        android:layout_height="wrap_content"-->
+                        <!--                        android:orientation="vertical">-->
+
+                        <!--                        &lt;!&ndash; Time Selection TextView &ndash;&gt;-->
+                        <!--                        <TextView-->
+                        <!--                            android:id="@+id/select_time"-->
+                        <!--                            android:layout_width="wrap_content"-->
+                        <!--                            android:layout_height="wrap_content"-->
+                        <!--                            android:text="Select Time"-->
+                        <!--                            android:padding="8dp"-->
+                        <!--                            android:background="?android:attr/selectableItemBackground"-->
+                        <!--                            android:onClick="showTimePicker" />-->
+
+                        <!--                        &lt;!&ndash; Other Inputs (ActMin, ActMax, Remarks) can go here &ndash;&gt;-->
+
+                        <!--                    </LinearLayout>-->
+                    </LinearLayout>
+
+                    <!--                <androidx.cardview.widget.CardView-->
+                    <!--                    android:id="@+id/measured_card_data"-->
+                    <!--                    android:layout_width="match_parent"-->
+                    <!--                    android:layout_height="810dp"-->
+                    <!--                    android:layout_below="@+id/measured"-->
+                    <!--                    android:layout_margin="10dp"-->
+                    <!--                    android:elevation="8dp"-->
+                    <!--                    app:cardElevation="5dp"-->
+                    <!--                    app:cardCornerRadius="10dp"-->
+                    <!--                    android:backgroundTint="#F6F5F5">-->
+
+                    <!--                    <RelativeLayout-->
+                    <!--                        android:layout_width="match_parent"-->
+                    <!--                        android:layout_height="wrap_content">-->
+
+                    <!--                        <androidx.cardview.widget.CardView-->
+                    <!--                            android:id="@+id/sk"-->
+                    <!--                            android:layout_width="match_parent"-->
+                    <!--                            android:layout_height="30dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:backgroundTint="#0DA0B3">-->
+
+                    <!--                            <TextView-->
+                    <!--                                android:layout_width="wrap_content"-->
+                    <!--                                android:layout_height="wrap_content"-->
+                    <!--                                android:fontFamily="sans-serif"-->
+                    <!--                                android:text="K"-->
+                    <!--                                android:layout_gravity="center"-->
+                    <!--                                android:backgroundTint="@color/blue"-->
+                    <!--                                android:textColor="@color/white"-->
+                    <!--                                android:textStyle="bold"-->
+                    <!--                                android:textSize="18sp" />-->
+
+                    <!--                        </androidx.cardview.widget.CardView>-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/k"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_below="@+id/sk"-->
+                    <!--                            android:layout_marginStart="60dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_marginEnd="27dp"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MIN"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/k_min_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/k"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="55dp"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/s"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginStart="45dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MAX"-->
+                    <!--                            android:layout_below="@+id/sk"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/k_max_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/k"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="40dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <androidx.cardview.widget.CardView-->
+                    <!--                            android:id="@+id/s_card"-->
+                    <!--                            android:layout_width="match_parent"-->
+                    <!--                            android:layout_height="30dp"-->
+                    <!--                           android:layout_below="@+id/k_max_box"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:backgroundTint="#0DA0B3">-->
+
+                    <!--                            <TextView-->
+                    <!--                                android:layout_width="wrap_content"-->
+                    <!--                                android:layout_height="wrap_content"-->
+                    <!--                                android:fontFamily="sans-serif"-->
+                    <!--                                android:text="S"-->
+                    <!--                                android:layout_gravity="center"-->
+                    <!--                                android:backgroundTint="@color/blue"-->
+                    <!--                                android:textColor="@color/white"-->
+                    <!--                                android:textStyle="bold"-->
+                    <!--                                android:textSize="18sp" />-->
+
+                    <!--                        </androidx.cardview.widget.CardView>-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/s_first"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_below="@+id/s_card"-->
+                    <!--                            android:layout_marginStart="60dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_marginEnd="27dp"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MIN"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/s_min_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/s_first"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="55dp"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/s_second"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginStart="45dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MAX"-->
+                    <!--                            android:layout_below="@+id/s_card"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/s_max_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/s_second"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="40dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <androidx.cardview.widget.CardView-->
+                    <!--                            android:id="@+id/e_card"-->
+                    <!--                            android:layout_width="match_parent"-->
+                    <!--                            android:layout_height="30dp"-->
+                    <!--                            android:layout_below="@+id/s_max_box"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:backgroundTint="#0DA0B3">-->
+
+                    <!--                            <TextView-->
+                    <!--                                android:layout_width="wrap_content"-->
+                    <!--                                android:layout_height="wrap_content"-->
+                    <!--                                android:fontFamily="sans-serif"-->
+                    <!--                                android:text="E"-->
+                    <!--                                android:layout_gravity="center"-->
+                    <!--                                android:backgroundTint="@color/blue"-->
+                    <!--                                android:textColor="@color/white"-->
+                    <!--                                android:textStyle="bold"-->
+                    <!--                                android:textSize="18sp" />-->
+
+                    <!--                        </androidx.cardview.widget.CardView>-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/e_first"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_below="@+id/e_card"-->
+                    <!--                            android:layout_marginStart="60dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_marginEnd="27dp"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MIN"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/e_min_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/e_first"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="55dp"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/e_second"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginStart="45dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MAX"-->
+                    <!--                            android:layout_below="@+id/e_card"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/e_max_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/e_second"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="40dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <androidx.cardview.widget.CardView-->
+                    <!--                            android:id="@+id/c_card"-->
+                    <!--                            android:layout_width="match_parent"-->
+                    <!--                            android:layout_height="30dp"-->
+                    <!--                            android:layout_below="@+id/e_max_box"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:backgroundTint="#0DA0B3">-->
+
+                    <!--                            <TextView-->
+                    <!--                                android:layout_width="wrap_content"-->
+                    <!--                                android:layout_height="wrap_content"-->
+                    <!--                                android:fontFamily="sans-serif"-->
+                    <!--                                android:text="C"-->
+                    <!--                                android:layout_gravity="center"-->
+                    <!--                                android:backgroundTint="@color/blue"-->
+                    <!--                                android:textColor="@color/white"-->
+                    <!--                                android:textStyle="bold"-->
+                    <!--                                android:textSize="18sp" />-->
+
+                    <!--                        </androidx.cardview.widget.CardView>-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/c_first"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_below="@+id/c_card"-->
+                    <!--                            android:layout_marginStart="60dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_marginEnd="27dp"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MIN"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/c_min_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/c_first"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="55dp"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/c_second"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginStart="45dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MAX"-->
+                    <!--                            android:layout_below="@+id/c_card"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/c_max_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/c_second"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="40dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <androidx.cardview.widget.CardView-->
+                    <!--                            android:id="@+id/d_card"-->
+                    <!--                            android:layout_width="match_parent"-->
+                    <!--                            android:layout_height="30dp"-->
+                    <!--                            android:layout_below="@+id/c_max_box"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:backgroundTint="#0DA0B3">-->
+
+                    <!--                            <TextView-->
+                    <!--                                android:layout_width="wrap_content"-->
+                    <!--                                android:layout_height="wrap_content"-->
+                    <!--                                android:fontFamily="sans-serif"-->
+                    <!--                                android:text="D"-->
+                    <!--                                android:layout_gravity="center"-->
+                    <!--                                android:backgroundTint="@color/blue"-->
+                    <!--                                android:textColor="@color/white"-->
+                    <!--                                android:textStyle="bold"-->
+                    <!--                                android:textSize="18sp" />-->
+
+                    <!--                        </androidx.cardview.widget.CardView>-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/d_first"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_below="@+id/d_card"-->
+                    <!--                            android:layout_marginStart="60dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_marginEnd="27dp"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MIN"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/d_min_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/d_first"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="55dp"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/d_second"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginStart="45dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MAX"-->
+                    <!--                            android:layout_below="@+id/d_card"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/d_max_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/d_second"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="40dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <androidx.cardview.widget.CardView-->
+                    <!--                            android:id="@+id/i_card"-->
+                    <!--                            android:layout_width="match_parent"-->
+                    <!--                            android:layout_height="30dp"-->
+                    <!--                            android:layout_below="@+id/d_max_box"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:backgroundTint="#0DA0B3">-->
+
+                    <!--                            <TextView-->
+                    <!--                                android:layout_width="wrap_content"-->
+                    <!--                                android:layout_height="wrap_content"-->
+                    <!--                                android:fontFamily="sans-serif"-->
+                    <!--                                android:text="I"-->
+                    <!--                                android:layout_gravity="center"-->
+                    <!--                                android:backgroundTint="@color/blue"-->
+                    <!--                                android:textColor="@color/white"-->
+                    <!--                                android:textStyle="bold"-->
+                    <!--                                android:textSize="18sp" />-->
+
+                    <!--                        </androidx.cardview.widget.CardView>-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/i_first"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_below="@+id/i_card"-->
+                    <!--                            android:layout_marginStart="60dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_marginEnd="27dp"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MIN"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/i_min_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/i_first"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="55dp"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/i_second"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginStart="45dp"-->
+                    <!--                            android:layout_marginTop="10dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="MAX"-->
+                    <!--                            android:layout_below="@+id/i_card"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/i_max_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/i_second"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="40dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="number"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/remark"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_below="@+id/i_max_box"-->
+                    <!--                            android:layout_marginStart="20dp"-->
+                    <!--                            android:layout_marginTop="20dp"-->
+                    <!--                            android:layout_marginEnd="27dp"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="REMARK"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/remark_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/remark"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="20dp"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="text"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                        <TextView-->
+                    <!--                            android:id="@+id/time"-->
+                    <!--                            android:layout_width="wrap_content"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:layout_marginStart="47dp"-->
+                    <!--                            android:layout_marginTop="20dp"-->
+                    <!--                            android:layout_toRightOf="@+id/k_min_box"-->
+                    <!--                            android:fontFamily="sans-serif"-->
+                    <!--                            android:text="TIME"-->
+                    <!--                            android:layout_below="@+id/i_max_box"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textSize="17sp" />-->
+
+                    <!--                        <EditText-->
+                    <!--                            android:id="@+id/time_box"-->
+                    <!--                            android:layout_width="130dp"-->
+                    <!--                            android:layout_height="40dp"-->
+                    <!--                            android:layout_below="@+id/time"-->
+                    <!--                            android:layout_marginTop="5dp"-->
+                    <!--                            android:layout_marginStart="80dp"-->
+                    <!--                            android:layout_toRightOf="@+id/remark_box"-->
+                    <!--                            android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                            android:fontFamily="@font/poppins_regular"-->
+                    <!--                            android:gravity="center_vertical"-->
+                    <!--                            android:inputType="text"-->
+                    <!--                            android:paddingHorizontal="12dp"-->
+                    <!--                            android:textColor="@color/black"-->
+                    <!--                            android:textColorHint="@color/grey"-->
+                    <!--                            android:textSize="16sp" />-->
+
+                    <!--                    </RelativeLayout>-->
+
+                    <!--                </androidx.cardview.widget.CardView>-->
+
+                    <!-- Horizontal Scroll View Section -->
+                    <!--                <HorizontalScrollView-->
+                    <!--                    android:id="@+id/hori"-->
+                    <!--                    android:layout_width="match_parent"-->
+                    <!--                    android:layout_height="wrap_content"-->
+                    <!--                    android:layout_below="@id/measured"-->
+                    <!--                    android:padding="16dp">-->
+
+                    <!--                    &lt;!&ndash; Inside the Horizontal Scroll View, place the TableLayouts &ndash;&gt;-->
+                    <!--                    <LinearLayout-->
+                    <!--                        android:layout_width="wrap_content"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:orientation="horizontal">-->
+
+                    <!--                        <TableLayout-->
+                    <!--                            android:layout_width="200dp"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:stretchColumns="1">-->
+
+                    <!--                            &lt;!&ndash; Row 1: Main Column &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                <TextView-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="75dp"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text="TASK ID"-->
+                    <!--                                    android:textSize="16sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_semibold"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:paddingEnd="16dp"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"/>-->
+                    <!--                            </TableRow>-->
+
+                    <!--                            &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                &lt;!&ndash; Subcolumn 3 &ndash;&gt;-->
+                    <!--                                <EditText-->
+                    <!--                                    android:id="@+id/task_id_box"-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="wrap_content"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text=""-->
+                    <!--                                    android:textSize="14sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_regular"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"-->
+                    <!--                                    android:padding="8dp"/>-->
+
+                    <!--                            </TableRow>-->
+
+                    <!--                        </TableLayout> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;-->
+
+                    <!--                        <TableLayout-->
+                    <!--                            android:layout_width="200dp"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:stretchColumns="1">-->
+
+                    <!--                            &lt;!&ndash; Row 1: Main Column &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                <TextView-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="75dp"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text="TASK DESC"-->
+                    <!--                                    android:textSize="16sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_semibold"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:paddingEnd="16dp"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"/>-->
+                    <!--                            </TableRow>-->
+
+                    <!--                            &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                &lt;!&ndash; Subcolumn 3 &ndash;&gt;-->
+                    <!--                                <EditText-->
+                    <!--                                    android:id="@+id/task_desc_box"-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="wrap_content"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text=""-->
+                    <!--                                    android:textSize="14sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_regular"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"-->
+                    <!--                                    android:padding="8dp"/>-->
+
+                    <!--                            </TableRow>-->
+
+                    <!--                        </TableLayout> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;-->
+
+                    <!--                            &lt;!&ndash; First Table Layout Section &ndash;&gt;-->
+                    <!--                            <TableLayout-->
+                    <!--                                android:id="@+id/one"-->
+                    <!--                                android:layout_width="300dp"-->
+                    <!--                                android:layout_height="wrap_content"-->
+
+                    <!--                                android:stretchColumns="1"> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;-->
+
+                    <!--                                &lt;!&ndash; Row 1: Main Column &ndash;&gt;-->
+                    <!--                                <TableRow-->
+                    <!--                                    android:layout_width="match_parent"-->
+                    <!--                                    android:layout_height="wrap_content">-->
+
+                    <!--                                    <TextView-->
+                    <!--                                        android:layout_width="0dp"-->
+                    <!--                                        android:layout_height="wrap_content"-->
+                    <!--                                        android:layout_weight="1"-->
+                    <!--                                        android:text="MIN/MAX"-->
+                    <!--                                        android:textSize="16sp"-->
+                    <!--                                        android:fontFamily="@font/poppins_semibold"-->
+                    <!--                                        android:textColor="@color/black"-->
+                    <!--                                        android:paddingEnd="16dp"-->
+                    <!--                                        android:gravity="center"-->
+                    <!--                                        android:background="@drawable/border_style"/>-->
+                    <!--                                </TableRow>-->
+
+                    <!--                                &lt;!&ndash; Row 2: Subcolumns &ndash;&gt;-->
+                    <!--                                <TableRow-->
+                    <!--                                    android:layout_width="match_parent"-->
+                    <!--                                    android:layout_height="wrap_content">-->
+
+                    <!--                                    &lt;!&ndash; Subcolumn 1 &ndash;&gt;-->
+                    <!--                                    <TextView-->
+                    <!--                                        android:layout_width="0dp"-->
+                    <!--                                        android:layout_height="wrap_content"-->
+                    <!--                                        android:layout_weight="1"-->
+                    <!--                                        android:text="MIN"-->
+                    <!--                                        android:textSize="14sp"-->
+                    <!--                                        android:fontFamily="@font/poppins_regular"-->
+                    <!--                                        android:textColor="@color/black"-->
+                    <!--                                        android:gravity="center"-->
+                    <!--                                        android:background="@drawable/border_style"-->
+                    <!--                                        android:padding="8dp"/>-->
+
+                    <!--                                    &lt;!&ndash; Subcolumn 2 &ndash;&gt;-->
+                    <!--                                    <TextView-->
+                    <!--                                        android:layout_width="0dp"-->
+                    <!--                                        android:layout_height="wrap_content"-->
+                    <!--                                        android:layout_weight="1"-->
+                    <!--                                        android:text="MAX"-->
+                    <!--                                        android:textSize="14sp"-->
+                    <!--                                        android:fontFamily="@font/poppins_regular"-->
+                    <!--                                        android:textColor="@color/black"-->
+                    <!--                                        android:gravity="center"-->
+                    <!--                                        android:background="@drawable/border_style"-->
+                    <!--                                        android:padding="8dp"/>-->
+                    <!--                                </TableRow>-->
+
+                    <!--                                &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;-->
+                    <!--                                <TableRow-->
+                    <!--                                    android:layout_width="match_parent"-->
+                    <!--                                    android:layout_height="wrap_content">-->
+
+                    <!--                                    &lt;!&ndash; Subcolumn 3 &ndash;&gt;-->
+                    <!--                                    <EditText-->
+                    <!--                                        android:id="@+id/k_min"-->
+                    <!--                                        android:layout_width="0dp"-->
+                    <!--                                        android:layout_height="wrap_content"-->
+                    <!--                                        android:layout_weight="1"-->
+                    <!--                                        android:text=""-->
+                    <!--                                        android:textSize="14sp"-->
+                    <!--                                        android:fontFamily="@font/poppins_regular"-->
+                    <!--                                        android:textColor="@color/black"-->
+                    <!--                                        android:gravity="center"-->
+                    <!--                                        android:inputType="numberDecimal"-->
+                    <!--                                        android:background="@drawable/border_style"-->
+                    <!--                                        android:padding="8dp"/>-->
+
+                    <!--                                    &lt;!&ndash; Subcolumn 4 &ndash;&gt;-->
+                    <!--                                    <EditText-->
+                    <!--                                        android:id="@+id/k_max"-->
+                    <!--                                        android:layout_width="0dp"-->
+                    <!--                                        android:layout_height="wrap_content"-->
+                    <!--                                        android:layout_weight="1"-->
+                    <!--                                        android:text=""-->
+                    <!--                                        android:textSize="14sp"-->
+                    <!--                                        android:fontFamily="@font/poppins_regular"-->
+                    <!--                                        android:textColor="@color/black"-->
+                    <!--                                        android:gravity="center"-->
+                    <!--                                        android:inputType="numberDecimal"-->
+                    <!--                                        android:background="@drawable/border_style"-->
+                    <!--                                        android:padding="8dp"/>-->
+                    <!--                                </TableRow>-->
+
+                    <!--                            </TableLayout>-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Second Table Layout Section &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableLayout&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="300dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:stretchColumns="1"> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Row 1: Main Column &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                    <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:text="s"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textSize="16sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:fontFamily="@font/poppins_semibold"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:paddingEnd="16dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:background="@drawable/border_style"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Row 2: Subcolumns &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                    &lt;!&ndash; Subcolumn 1 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:text="MIN"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:padding="8dp"/>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                    &lt;!&ndash; Subcolumn 2 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:text="MAX"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:padding="8dp"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                    &lt;!&ndash; Subcolumn 3 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    <EditText&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:id="@+id/s_min"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:text=""&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:padding="8dp"/>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                    &lt;!&ndash; Subcolumn 4 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    <EditText&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:id="@+id/s_max"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:text=""&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                        android:padding="8dp"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            </TableLayout>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                        <TableLayout&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            android:layout_width="300dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            android:stretchColumns="1"> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Row 1: Main Column &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text="e"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="16sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_semibold"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:paddingEnd="16dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Row 2: Subcolumns &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 1 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text="MIN"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 2 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text="MAX"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 3 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <EditText&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:id="@+id/e_min"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text=""&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 4 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <EditText&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:id="@+id/e_max"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text=""&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                        </TableLayout>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                        <TableLayout&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            android:layout_width="300dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            android:stretchColumns="1"> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Row 1: Main Column &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text="c"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="16sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_semibold"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:paddingEnd="16dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Row 2: Subcolumns &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 1 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text="MIN"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 2 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text="MAX"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 3 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <EditText&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:id="@+id/c_min"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text=""&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 4 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <EditText&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:id="@+id/c_max"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text=""&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                        </TableLayout>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                        <TableLayout&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            android:layout_width="300dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            android:stretchColumns="1"> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Row 1: Main Column &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text="d"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="16sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_semibold"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:paddingEnd="16dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Row 2: Subcolumns &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 1 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text="MIN"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 2 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <TextView&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text="MAX"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                            &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            <TableRow&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_width="match_parent"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                android:layout_height="wrap_content">&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 3 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <EditText&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:id="@+id/d_min"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text=""&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                                &lt;!&ndash; Subcolumn 4 &ndash;&gt;&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                <EditText&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:id="@+id/d_max"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_width="0dp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_height="wrap_content"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:layout_weight="1"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:text=""&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textSize="14sp"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:fontFamily="@font/poppins_regular"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:textColor="@color/black"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:gravity="center"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:background="@drawable/border_style"&ndash;&gt;-->
+                    <!--&lt;!&ndash;                                    android:padding="8dp"/>&ndash;&gt;-->
+                    <!--&lt;!&ndash;                            </TableRow>&ndash;&gt;-->
+
+                    <!--&lt;!&ndash;                        </TableLayout>&ndash;&gt;-->
+
+                    <!--                        <TableLayout-->
+                    <!--                            android:layout_width="300dp"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:stretchColumns="1"> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;-->
+
+                    <!--                            &lt;!&ndash; Row 1: Main Column &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                <TextView-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="wrap_content"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text="ACTUAL MIN/MAX"-->
+                    <!--                                    android:textSize="16sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_semibold"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:paddingEnd="16dp"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"/>-->
+                    <!--                            </TableRow>-->
+
+                    <!--                            &lt;!&ndash; Row 2: Subcolumns &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                &lt;!&ndash; Subcolumn 1 &ndash;&gt;-->
+                    <!--                                <TextView-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="wrap_content"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text="MIN"-->
+                    <!--                                    android:textSize="14sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_regular"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"-->
+                    <!--                                    android:padding="8dp"/>-->
+
+                    <!--                                &lt;!&ndash; Subcolumn 2 &ndash;&gt;-->
+                    <!--                                <TextView-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="wrap_content"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text="MAX"-->
+                    <!--                                    android:textSize="14sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_regular"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"-->
+                    <!--                                    android:padding="8dp"/>-->
+                    <!--                            </TableRow>-->
+
+                    <!--                            &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                &lt;!&ndash; Subcolumn 3 &ndash;&gt;-->
+                    <!--                                <EditText-->
+                    <!--                                    android:id="@+id/i_min"-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="wrap_content"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text=""-->
+                    <!--                                    android:textSize="14sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_regular"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:inputType="numberDecimal"-->
+                    <!--                                    android:background="@drawable/border_style"-->
+                    <!--                                    android:padding="8dp"/>-->
+
+                    <!--                                &lt;!&ndash; Subcolumn 4 &ndash;&gt;-->
+                    <!--                                <EditText-->
+                    <!--                                    android:id="@+id/i_max"-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="wrap_content"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text=""-->
+                    <!--                                    android:textSize="14sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_regular"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:inputType="numberDecimal"-->
+                    <!--                                    android:background="@drawable/border_style"-->
+                    <!--                                    android:padding="8dp"/>-->
+                    <!--                            </TableRow>-->
+
+                    <!--                        </TableLayout>-->
+
+                    <!--                        <TableLayout-->
+                    <!--                            android:layout_width="200dp"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:stretchColumns="1">-->
+
+                    <!--                            &lt;!&ndash; Row 1: Main Column &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                <TextView-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="75dp"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text="REMARK"-->
+                    <!--                                    android:textSize="16sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_semibold"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:paddingEnd="16dp"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"/>-->
+                    <!--                            </TableRow>-->
+
+                    <!--                        &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;-->
+                    <!--                        <TableRow-->
+                    <!--                            android:layout_width="match_parent"-->
+                    <!--                            android:layout_height="wrap_content">-->
+
+                    <!--                            &lt;!&ndash; Subcolumn 3 &ndash;&gt;-->
+                    <!--                            <EditText-->
+                    <!--                                android:id="@+id/remark_box"-->
+                    <!--                                android:layout_width="0dp"-->
+                    <!--                                android:layout_height="wrap_content"-->
+                    <!--                                android:layout_weight="1"-->
+                    <!--                                android:text=""-->
+                    <!--                                android:textSize="14sp"-->
+                    <!--                                android:fontFamily="@font/poppins_regular"-->
+                    <!--                                android:textColor="@color/black"-->
+                    <!--                                android:gravity="center"-->
+                    <!--                                android:background="@drawable/border_style"-->
+                    <!--                                android:padding="8dp"/>-->
+
+                    <!--                        </TableRow>-->
+
+                    <!--                        </TableLayout> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;-->
+
+                    <!--                        <TableLayout-->
+                    <!--                            android:layout_width="200dp"-->
+                    <!--                            android:layout_height="wrap_content"-->
+                    <!--                            android:stretchColumns="1">-->
+
+                    <!--                            &lt;!&ndash; Row 1: Main Column &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                <TextView-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="75dp"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text="TIME"-->
+                    <!--                                    android:textSize="16sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_semibold"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:paddingEnd="16dp"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"/>-->
+                    <!--                            </TableRow>-->
+
+                    <!--                            &lt;!&ndash; Row 3: Subcolumns &ndash;&gt;-->
+                    <!--                            <TableRow-->
+                    <!--                                android:layout_width="match_parent"-->
+                    <!--                                android:layout_height="wrap_content">-->
+
+                    <!--                                &lt;!&ndash; Subcolumn 3 &ndash;&gt;-->
+                    <!--                                <EditText-->
+                    <!--                                    android:id="@+id/time_box"-->
+                    <!--                                    android:layout_width="0dp"-->
+                    <!--                                    android:layout_height="wrap_content"-->
+                    <!--                                    android:layout_weight="1"-->
+                    <!--                                    android:text=""-->
+                    <!--                                    android:textSize="14sp"-->
+                    <!--                                    android:fontFamily="@font/poppins_regular"-->
+                    <!--                                    android:textColor="@color/black"-->
+                    <!--                                    android:gravity="center"-->
+                    <!--                                    android:background="@drawable/border_style"-->
+                    <!--                                    android:padding="8dp"/>-->
+
+                    <!--                            </TableRow>-->
+
+                    <!--                        </TableLayout> &lt;!&ndash; Ensures columns stretch to fit &ndash;&gt;-->
+
+                    <!--                    </LinearLayout>-->
+
+                    <!--                </HorizontalScrollView>-->
+
+                    <Button
+                        android:id="@+id/save_btn"
+                        android:layout_width="130dp"
+                        android:layout_height="50dp"
+                        android:layout_below="@+id/bolt_screw_hori"
+                        android:layout_marginTop="20dp"
+                        android:layout_centerInParent="true"
+                        android:text="save"
+                        android:background="@drawable/qcbtn"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:textSize="18sp"/>
+
+                    <Button
+                        android:id="@+id/update_btn"
+                        android:layout_width="130dp"
+                        android:layout_height="50dp"
+                        android:layout_below="@+id/bolt_screw_hori"
+                        android:layout_marginTop="20dp"
+                        android:layout_centerInParent="true"
+                        android:text="Update"
+                        android:background="@drawable/qcbtn"
+                        android:textColor="@color/white"
+                        android:visibility="gone"
+                        android:textStyle="bold"
+                        android:textSize="18sp"/>
+
+                    <ProgressBar
+                        android:id="@+id/progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/bolt_screw_hori"
+                        android:layout_marginTop="20dp"
+                        android:layout_centerInParent="true"
+                        android:visibility="gone"
+                        android:indeterminate="true" />
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+</ScrollView>

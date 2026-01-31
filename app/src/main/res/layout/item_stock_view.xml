@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <TableLayout
+        android:id="@+id/tableLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="1"
+        android:padding="16dp"
+        android:orientation="vertical">
+
+        <!-- Table Header -->
+        <TableRow>
+            <TextView
+                android:id="@+id/columnItemNo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ITEMNO"
+                android:textStyle="bold"
+                android:paddingEnd="10dp"/>
+            <TextView
+                android:id="@+id/columnDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DESC"
+                android:textStyle="bold"
+                android:paddingEnd="10dp"/>
+            <TextView
+                android:id="@+id/columnLocation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="LOCATION"
+                android:textStyle="bold"
+                android:paddingEnd="10dp"/>
+            <TextView
+                android:id="@+id/columnStockInHand"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="STOCKINHAND"
+                android:textStyle="bold"
+                android:paddingEnd="10dp"/>
+            <TextView
+                android:id="@+id/columnStockAvailable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="STOCKAVAL"
+                android:textStyle="bold"
+                android:paddingEnd="10dp"/>
+            <TextView
+                android:id="@+id/columnQtyCommit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="QTYCOMMIT"
+                android:textStyle="bold"/>
+        </TableRow>
+    </TableLayout>
+
+</LinearLayout>

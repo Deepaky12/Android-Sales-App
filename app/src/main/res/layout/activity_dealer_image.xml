@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.Dealer_image_Activity">
+
+    <ImageView
+        android:id="@+id/add_cust_image"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/add"
+        android:layout_marginTop="23dp"
+        android:layout_marginStart="5dp"/>
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/photo"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="90dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <ImageView
+        android:id="@+id/preview_photo"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/preview"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="20dp"/>
+
+    <TextView
+        android:id="@+id/texts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_below="@+id/imageView"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <ImageView
+        android:id="@+id/add_cust_image2"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/add"
+        android:layout_marginTop="23dp"
+        android:layout_below="@+id/texts"
+        android:layout_marginStart="5dp"/>
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/photo"
+        android:layout_marginTop="20dp"
+        android:layout_below="@+id/texts"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="90dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <ImageView
+        android:id="@+id/preview_photo2"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/preview"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@+id/texts"
+        android:layout_marginEnd="20dp"/>
+
+    <TextView
+        android:id="@+id/texts_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_below="@+id/preview_photo2"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <ImageView
+        android:id="@+id/add_cust_image3"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/add"
+        android:layout_marginTop="23dp"
+        android:layout_below="@+id/texts_2"
+        android:layout_marginStart="5dp"/>
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/photo"
+        android:layout_marginTop="20dp"
+        android:layout_below="@+id/texts_2"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="90dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <ImageView
+        android:id="@+id/preview_photo3"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/preview"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@+id/texts_2"
+        android:layout_marginEnd="20dp"/>
+
+    <TextView
+        android:id="@+id/texts_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_below="@+id/preview_photo3"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <ImageView
+        android:id="@+id/add_cust_image4"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/add"
+        android:layout_marginTop="23dp"
+        android:layout_below="@+id/texts_3"
+        android:layout_marginStart="5dp"/>
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/photo"
+        android:layout_marginTop="20dp"
+        android:layout_below="@+id/texts_3"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="90dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <ImageView
+        android:id="@+id/preview_photo4"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/preview"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@+id/texts_3"
+        android:layout_marginEnd="20dp"/>
+
+    <TextView
+        android:id="@+id/texts_4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_below="@+id/preview_photo4"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <ImageView
+        android:id="@+id/add_cust_image5"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/add"
+        android:layout_marginTop="23dp"
+        android:layout_below="@+id/texts_4"
+        android:layout_marginStart="5dp"/>
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/photo"
+        android:layout_marginTop="20dp"
+        android:layout_below="@+id/texts_4"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="90dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <ImageView
+        android:id="@+id/preview_photo5"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/preview"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@+id/texts_4"
+        android:layout_marginEnd="20dp"/>
+
+    <TextView
+        android:id="@+id/texts_5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_below="@+id/preview_photo5"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <ImageView
+        android:id="@+id/add_cust_image6"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/add"
+        android:layout_marginTop="23dp"
+        android:layout_below="@+id/texts_5"
+        android:layout_marginStart="5dp"/>
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/photo"
+        android:layout_marginTop="20dp"
+        android:layout_below="@+id/texts_5"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="90dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <ImageView
+        android:id="@+id/preview_photo6"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/preview"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@+id/texts_5"
+        android:layout_marginEnd="20dp"/>
+
+    <TextView
+        android:id="@+id/texts_6"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_below="@+id/preview_photo6"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <ImageView
+        android:id="@+id/add_cust_image7"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/add"
+        android:layout_marginTop="23dp"
+        android:layout_below="@+id/texts_6"
+        android:layout_marginStart="5dp"/>
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/photo"
+        android:layout_marginTop="20dp"
+        android:layout_below="@+id/texts_6"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="90dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <ImageView
+        android:id="@+id/preview_photo7"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/preview"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@+id/texts_6"
+        android:layout_marginEnd="20dp"/>
+
+    <TextView
+        android:id="@+id/texts_7"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_below="@+id/preview_photo7"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <ImageView
+        android:id="@+id/add_cust_image8"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:src="@drawable/add"
+        android:layout_marginTop="23dp"
+        android:layout_below="@+id/texts_7"
+        android:layout_marginStart="5dp"/>
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/photo"
+        android:layout_marginTop="20dp"
+        android:layout_below="@+id/texts_7"
+        android:layout_alignParentEnd="true"
+        android:layout_marginEnd="90dp"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <ImageView
+        android:id="@+id/preview_photo8"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/preview"
+        android:layout_marginTop="20dp"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@+id/texts_7"
+        android:layout_marginEnd="20dp"/>
+
+    <TextView
+        android:id="@+id/texts_8"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:layout_below="@+id/preview_photo8"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="10dp"/>
+
+    <Button
+        android:id="@+id/btn"
+        android:layout_width="170dp"
+        android:layout_height="48dp"
+        android:layout_below="@+id/texts_8"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="50dp"
+        android:layout_marginBottom="10dp"
+        android:background="@drawable/button_rounded_background"
+        android:text="Submit"
+        android:textColor="@color/white"
+        android:textSize="18sp" />
+
+</RelativeLayout>

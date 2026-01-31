@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Activity.Cash_Entry_Activity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/card"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/new_gradient">
+
+            <ImageView
+                android:id="@+id/arrow"
+                android:layout_width="50dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="5dp"
+                android:src="@drawable/baseline_keyboard_arrow_left_24"
+                android:tint="@color/white"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Payment Entry"
+                android:gravity="center"
+                android:layout_marginTop="14dp"
+                android:textSize="20sp"
+                android:fontFamily="@font/poppins_semibold"
+                android:textColor="@color/white"
+                android:textStyle="bold"/>
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/captured_image_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitCenter"
+                android:adjustViewBounds="true"
+                android:visibility="gone"
+                />
+
+            <Button
+                android:id="@+id/cancel_button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cancel"
+                android:layout_alignParentBottom="true"
+                android:layout_centerHorizontal="true"
+                android:layout_margin="16dp"
+                android:visibility="gone"/>
+
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+<!--                                        <TextView-->
+<!--                                            android:id="@+id/entry"-->
+<!--                                            android:layout_width="wrap_content"-->
+<!--                                            android:layout_height="wrap_content"-->
+<!--                                            android:text="Entry No."-->
+<!--                                            android:textSize="18sp"-->
+<!--                                            android:textColor="@color/black"-->
+<!--                                            android:fontFamily="sans-serif"-->
+<!--                                            android:layout_marginStart="10dp"-->
+<!--                                            android:layout_marginTop="20dp"/>-->
+
+                    <TextView
+                        android:id="@+id/entry_box"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:layout_marginTop="20sp"
+                        android:textSize="18sp"
+                        android:layout_marginStart="5dp"/>
+
+<!--                                        <EditText-->
+<!--                                            android:id="@+id/entry_box"-->
+<!--                                            android:layout_width="match_parent"-->
+<!--                                            android:layout_height="45dp"-->
+<!--                                            android:textColor="@color/black"-->
+<!--                                            android:paddingHorizontal="12dp"-->
+<!--                                            android:layout_marginStart="10dp"-->
+<!--                                            android:layout_marginEnd="10dp"-->
+<!--                                            android:layout_below="@+id/entry"-->
+<!--                                            android:background="@drawable/card_edit_black_round_8"-->
+<!--                                            android:textSize="16sp"-->
+<!--                                            android:fontFamily="@font/poppins_regular"-->
+<!--                                            android:gravity="center_vertical"-->
+<!--                                            android:textColorHint="@color/grey"-->
+<!--                                            android:inputType="number"-->
+<!--                                            android:layout_marginTop="8dp"-->
+<!--                                            android:focusable="false"-->
+<!--                                            android:focusableInTouchMode="false"-->
+<!--                                            />-->
+
+                    <TextView
+                        android:id="@+id/customer_care"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Customer Name"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/customer_box"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/customer_care"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:hint="Select Customer name"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+                    <!--                    <TextView-->
+                    <!--                        android:id="@+id/cust_id"-->
+                    <!--                        android:layout_width="wrap_content"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:layout_below="@id/entry_box"-->
+                    <!--                        android:layout_toRightOf="@+id/customer_care"-->
+                    <!--                        android:layout_marginTop="20dp"-->
+                    <!--                        android:layout_marginStart="70dp"-->
+                    <!--                        android:text="CustID"-->
+                    <!--                        android:fontFamily="sans-serif"-->
+                    <!--                        android:textSize="18sp"-->
+                    <!--                        android:textColor="@color/black"/>-->
+
+                    <!--                    <AutoCompleteTextView-->
+                    <!--                        android:id="@+id/custid_box"-->
+                    <!--                        android:layout_width="70dp"-->
+                    <!--                        android:layout_height="45dp"-->
+                    <!--                        android:textColor="@color/black"-->
+                    <!--                        android:paddingHorizontal="12dp"-->
+                    <!--                        android:layout_marginStart="10dp"-->
+                    <!--                        android:layout_marginEnd="10dp"-->
+                    <!--                        android:layout_below="@+id/cust_id"-->
+                    <!--                        android:layout_toRightOf="@+id/customer_box"-->
+                    <!--                        android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                        android:textSize="16sp"-->
+                    <!--                        android:fontFamily="@font/poppins_regular"-->
+                    <!--                        android:gravity="center_vertical"-->
+                    <!--                        android:textColorHint="@color/grey"-->
+                    <!--                        android:layout_marginTop="8dp"-->
+                    <!--                        android:inputType="text"-->
+                    <!--                        android:focusable="false"-->
+                    <!--                        android:focusableInTouchMode="false"/>-->
+
+                    <!--                    <TextView-->
+                    <!--                        android:id="@+id/loc"-->
+                    <!--                        android:layout_width="wrap_content"-->
+                    <!--                        android:layout_height="wrap_content"-->
+                    <!--                        android:layout_below="@id/entry_box"-->
+                    <!--                        android:layout_toRightOf="@+id/cust_id"-->
+                    <!--                        android:layout_marginTop="20dp"-->
+                    <!--                        android:layout_marginStart="70dp"-->
+                    <!--                        android:text="Location"-->
+                    <!--                        android:fontFamily="sans-serif"-->
+                    <!--                        android:textSize="18sp"-->
+                    <!--                        android:textColor="@color/black"/>-->
+
+                    <!--                    <AutoCompleteTextView-->
+                    <!--                        android:id="@+id/loc_box"-->
+                    <!--                        android:layout_width="100dp"-->
+                    <!--                        android:layout_height="45dp"-->
+                    <!--                        android:textColor="@color/black"-->
+                    <!--                        android:paddingHorizontal="12dp"-->
+                    <!--                        android:layout_marginStart="10dp"-->
+                    <!--                        android:layout_marginEnd="10dp"-->
+                    <!--                        android:layout_below="@+id/loc"-->
+                    <!--                        android:layout_toRightOf="@+id/custid_box"-->
+                    <!--                        android:background="@drawable/card_edit_black_round_8"-->
+                    <!--                        android:textSize="16sp"-->
+                    <!--                        android:fontFamily="@font/poppins_regular"-->
+                    <!--                        android:gravity="center_vertical"-->
+                    <!--                        android:textColorHint="@color/grey"-->
+                    <!--                        android:layout_marginTop="8dp"-->
+                    <!--                        android:inputType="text"-->
+                    <!--                        android:focusable="false"-->
+                    <!--                        android:focusableInTouchMode="false"/>-->
+
+                    <TextView
+                        android:id="@+id/total_amount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/customer_box"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Total Outstanding Amount"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <EditText
+                        android:id="@+id/total_amount_box"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/total_amount"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="number"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:textSize="16sp" />
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/inv_card"
+                        android:layout_width="match_parent"
+                        android:layout_height="280dp"
+                        android:layout_margin="10dp"
+                        android:elevation="8dp"
+                        app:cardElevation="3dp"
+                        app:cardCornerRadius="8dp"
+                        android:backgroundTint="#F6F5F5"
+                        android:layout_below="@+id/cardss">
+<!--                        android:backgroundTint="#F6F5F5"-->
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/order"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="30dp"
+                                android:fontFamily="sans-serif"
+                                android:text="Invoice No."
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <ImageView
+                                android:id="@+id/add_image"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_marginTop="25dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_toRightOf="@+id/order"
+                                android:src="@drawable/add" />
+
+                            <ImageView
+                                android:id="@+id/invoice_btn"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_marginTop="25dp"
+                                android:layout_toRightOf="@+id/add_image"
+                                android:src="@drawable/open_list" />
+
+                            <TextView
+                                android:id="@+id/total"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="30dp"
+                                android:fontFamily="sans-serif"
+                                android:layout_alignParentEnd="true"
+                                android:textColor="@color/black"
+                                android:textSize="17sp" />
+
+                            <androidx.cardview.widget.CardView
+                                android:id="@+id/new_card"
+                                android:layout_width="150dp"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/order"
+                                android:layout_margin="8dp"
+                                app:cardElevation="4dp"
+                                app:cardBackgroundColor="@android:color/white"
+                                app:cardCornerRadius="8dp">
+
+                                <Spinner
+                                    android:id="@+id/invoice_box"
+                                    android:layout_width="150dp"
+                                    android:layout_height="45dp" />
+
+                            </androidx.cardview.widget.CardView>
+
+                            <ProgressBar
+                                android:id="@+id/progressBars"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="40dp"
+                                android:layout_marginTop="5dp"
+                                android:layout_below="@+id/order"
+                                android:visibility="gone"/>
+
+                            <TextView
+                                android:id="@+id/date"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="30dp"
+                             android:layout_toRightOf="@+id/invoice_btn"
+                                android:layout_marginStart="45dp"
+                                android:fontFamily="sans-serif"
+                                android:text="Invoice Date"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <EditText
+                                android:id="@+id/date_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/date"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginEnd="10dp"
+                                android:layout_alignParentEnd="true"
+                                android:layout_marginStart="50dp"
+                                android:layout_toRightOf="@id/new_card"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="textEmailAddress"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp" />
+
+                            <TextView
+                                android:id="@+id/blac_amnt"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/new_card"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginEnd="27dp"
+                                android:fontFamily="sans-serif"
+                                android:text="Bill Amount"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <EditText
+                                android:id="@+id/blac_box"
+                                android:layout_width="130dp"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/blac_amnt"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginStart="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="number"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textSize="16sp" />
+
+                            <TextView
+                                android:id="@+id/pend_amnt"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="80dp"
+                                android:layout_marginTop="5dp"
+                              android:layout_toRightOf="@+id/blac_amnt"
+                                android:layout_below="@+id/new_card"
+                                android:fontFamily="sans-serif"
+                                android:text="Pend Amount"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <EditText
+                                android:id="@+id/pend_amnt_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/pend_amnt"
+                                android:layout_marginStart="75dp"
+                                android:layout_marginTop="5dp"
+                                android:layout_toRightOf="@+id/blac_box"
+                                android:layout_marginEnd="10dp"
+                                android:layout_alignParentEnd="true"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="number"
+                                android:paddingHorizontal="12dp"
+                                android:focusable="false"
+                                android:focusableInTouchMode="false"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp" />
+
+                            <TextView
+                                android:id="@+id/amnt_pay"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="5dp"
+                                android:layout_below="@+id/pend_amnt_box"
+                                android:layout_marginStart="10dp"
+                                android:fontFamily="sans-serif"
+                                android:text="Enter Pay Amount"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <EditText
+                                android:id="@+id/amount_pay_box"
+                                android:layout_width="150dp"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/amnt_pay"
+                                android:layout_marginTop="5dp"
+                                android:layout_marginStart="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:hint="Enter Amount"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="numberDecimal"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp" />
+
+<!--                            <Button-->
+<!--                                android:id="@+id/invoice_btn"-->
+<!--                                android:layout_width="140dp"-->
+<!--                                android:layout_height="50dp"-->
+<!--                                android:layout_below="@+id/amnt_pay"-->
+<!--                                android:layout_toRightOf="@+id/amount_pay_box"-->
+<!--                                android:layout_marginStart="70dp"-->
+<!--                                android:layout_marginEnd="10dp"-->
+<!--                                android:text="Show Detail"-->
+<!--                                android:background="@drawable/button_rounded_background"-->
+<!--                                android:textColor="@color/white"-->
+<!--                                android:textStyle="bold"-->
+<!--                                android:textSize="15sp"/>-->
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <TextView
+                        android:id="@+id/amount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/paid_amount_box"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Total Pending Amount"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <EditText
+                        android:id="@+id/total_pend_amount_box"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/amount"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:inputType="number"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+
+                    <TextView
+                        android:id="@+id/paid_amount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/inv_card"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Total Paid Amount"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <EditText
+                        android:id="@+id/paid_amount_box"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/paid_amount"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="number"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:focusable="false"
+                        android:focusableInTouchMode="false"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/amount_pay"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_below="@+id/pend_amount_box"-->
+<!--                        android:layout_marginStart="10dp"-->
+<!--                        android:layout_marginTop="20dp"-->
+<!--                        android:fontFamily="sans-serif"-->
+<!--                        android:text="Pay Amnt"-->
+<!--                        android:textColor="@color/black"-->
+<!--                        android:textSize="18sp" />-->
+
+<!--                    <EditText-->
+<!--                        android:id="@+id/amount_pay_box"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="45dp"-->
+<!--                        android:layout_below="@+id/amount_pay"-->
+<!--                        android:layout_marginStart="10dp"-->
+<!--                        android:layout_marginTop="8dp"-->
+<!--                        android:layout_marginEnd="10dp"-->
+<!--                        android:background="@drawable/card_edit_black_round_8"-->
+<!--                        android:fontFamily="@font/poppins_regular"-->
+<!--                        android:gravity="center_vertical"-->
+<!--                        android:inputType="number"-->
+<!--                        android:hint="Enter Pay Amnt"-->
+<!--                        android:paddingHorizontal="12dp"-->
+<!--                        android:textColor="@color/black"-->
+<!--                        android:textColorHint="@color/grey"-->
+<!--                        android:textSize="16sp" />-->
+
+
+                    <TextView
+                        android:id="@+id/cash_method"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/total_amount_box"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Mode of Payment"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cardss"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/cash_method"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp">
+
+                        <Spinner
+                            android:id="@+id/mainSpinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginEnd="10dp" />
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/product_add_card"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_below="@+id/total_pend_amount_box"
+                        android:elevation="8dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginTop="20dp"
+                        app:cardElevation="3dp"
+                        app:cardCornerRadius="8dp"
+                        android:backgroundTint="#F6F5F5">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+
+                            <TextView
+                                android:id="@+id/customer_image"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="25dp"
+                                android:fontFamily="sans-serif"
+                                android:text="Customter"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <ImageView
+                                android:id="@+id/add_cust_image"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:layout_marginTop="23dp"
+                                android:layout_toRightOf="@+id/customer_image"
+                                android:src="@drawable/add" />
+
+                            <ImageView
+                                android:id="@+id/imageView"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_marginTop="20dp"
+                                android:layout_marginStart="5dp"
+                                android:layout_toRightOf="@+id/add_cust_image"
+                                android:clickable="true"
+                                android:focusable="true"
+                                android:src="@drawable/photo" />
+
+                            <ImageView
+                                android:id="@+id/preview_photo"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:layout_toRightOf="@+id/imageView"
+                                android:layout_marginStart="5dp"
+                                android:layout_marginTop="20dp"
+                                android:src="@drawable/preview" />
+
+                            <TextView
+                                android:id="@+id/texts"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/customer_image"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="10dp"
+                                android:layout_marginEnd="10dp"
+                                android:text="" />
+
+                            <TextView
+                                android:id="@+id/desc"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_below="@+id/texts"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="20dp"
+                                android:fontFamily="sans-serif"
+                                android:text="Description"
+                                android:textColor="@color/black"
+                                android:textSize="18sp" />
+
+                            <EditText
+                                android:id="@+id/desc_box"
+                                android:layout_width="match_parent"
+                                android:layout_height="45dp"
+                                android:layout_below="@+id/desc"
+                                android:layout_marginStart="10dp"
+                                android:layout_marginTop="8dp"
+                                android:layout_marginEnd="10dp"
+                                android:background="@drawable/card_edit_black_round_8"
+                                android:fontFamily="@font/poppins_regular"
+                                android:gravity="center_vertical"
+                                android:inputType="text"
+                                android:paddingHorizontal="12dp"
+                                android:textColor="@color/black"
+                                android:hint="Enter Image Description"
+                                android:textColorHint="@color/grey"
+                                android:textSize="16sp" />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <Button
+                        android:id="@+id/btn"
+                        android:layout_width="170dp"
+                        android:layout_height="48dp"
+                        android:layout_below="@+id/product_add_card"
+                        android:layout_centerInParent="true"
+                        android:layout_marginTop="50dp"
+                        android:layout_marginBottom="10dp"
+                        android:background="@drawable/button_rounded_background"
+                        android:text="Submit"
+                        android:textColor="@color/white"
+                        android:textSize="18sp" />
+
+<!--                    <Button-->
+<!--                        android:id="@+id/btns"-->
+<!--                        android:layout_width="170dp"-->
+<!--                        android:layout_height="48dp"-->
+<!--                        android:layout_below="@+id/btn"-->
+<!--                        android:layout_centerInParent="true"-->
+<!--                        android:layout_marginTop="50dp"-->
+<!--                        android:layout_marginBottom="10dp"-->
+<!--                        android:background="@drawable/button_rounded_background"-->
+<!--                        android:text="Submit"-->
+<!--                        android:textColor="@color/white"-->
+<!--                        android:textSize="18sp" />-->
+
+                    <!-- In your activity_cash_entry.xml layout file -->
+                    <ProgressBar
+                        android:id="@+id/progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@id/product_add_card"
+                        android:layout_centerInParent="true"
+                        android:layout_marginTop="60dp"
+                        android:visibility="gone" /> <!-- Initially hidden -->
+
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </LinearLayout>
+
+</ScrollView>

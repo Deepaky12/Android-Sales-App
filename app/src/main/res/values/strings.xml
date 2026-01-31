@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sales Person</string>
+    <!--    <string name="app_name">Online Inspection</string>-->
+    <string name="spinner_prompt">Select an item</string>
+    <string-array name="spinner_items">
+        <item>Item 1</item>
+        <item>Item 2</item>
+        <item>Item 3</item>
+    </string-array>
+</resources>

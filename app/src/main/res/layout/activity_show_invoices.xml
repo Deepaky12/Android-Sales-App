@@ -1,0 +1,61 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.ShowInvoicesActivity">
+
+    <!-- Title card with an arrow and the title -->
+    <RelativeLayout
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/new_gradient">
+
+        <ImageView
+            android:id="@+id/arrow"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="5dp"
+            android:src="@drawable/baseline_keyboard_arrow_left_24"
+            android:tint="@color/white"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="List Of Invoices"
+            android:gravity="center"
+            android:layout_marginTop="14dp"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="@color/white"
+            android:textStyle="bold"/>
+
+    </RelativeLayout>
+
+    <!-- Serial number text below the header -->
+    <TextView
+        android:id="@+id/invoices_srno"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text=""
+        android:gravity="center"
+        android:layout_marginTop="14dp"
+        android:layout_below="@+id/card"
+        android:textSize="18sp"
+        android:fontFamily="@font/poppins_semibold"
+        android:textColor="@color/black"
+        android:textStyle="bold"/>
+
+    <!-- RecyclerView to display the list of invoices -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/inv_rv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/invoices_srno"
+        android:layout_margin="10dp"
+        android:orientation="horizontal"/>
+
+</RelativeLayout>

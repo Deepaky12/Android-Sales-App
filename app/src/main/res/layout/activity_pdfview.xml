@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.PDFVIEW_ACT">
+
+    <AutoCompleteTextView
+        android:id="@+id/autoCompleteTextView"
+        android:layout_width="match_parent"
+        android:layout_height="45dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/card_edit_black_round_8"
+        android:fontFamily="@font/poppins_regular"
+        android:gravity="center_vertical"
+        android:hint="Select From Order No."
+        android:inputType="text"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/grey"
+        android:textSize="16sp" />
+
+<!--    <AutoCompleteTextView-->
+<!--        android:id="@+id/to_order_no"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="45dp"-->
+<!--        android:layout_below="@+id/from_order_no"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:layout_marginEnd="10dp"-->
+<!--        android:background="@drawable/card_edit_black_round_8"-->
+<!--        android:fontFamily="@font/poppins_regular"-->
+<!--        android:gravity="center_vertical"-->
+<!--        android:hint="Select To Order No."-->
+<!--        android:inputType="text"-->
+<!--        android:paddingHorizontal="12dp"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:textColorHint="@color/grey"-->
+<!--        android:textSize="16sp" />-->
+
+</RelativeLayout>

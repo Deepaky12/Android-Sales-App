@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.SalesPerson" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#FFFFFF</item>
+<!--        <item name="android:windowLightStatusBar">true</item> &lt;!&ndash; Optional: If you want light status bar icons &ndash;&gt;-->
+<!--        <item name="colorAccent">@color/white</item>-->
+    </style>
+
+</resources>

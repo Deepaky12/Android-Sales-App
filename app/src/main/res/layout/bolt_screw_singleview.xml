@@ -1,0 +1,82 @@
+<!-- single_row_bolt_screw.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="4dp">
+
+    <!-- Text Views for static data (SrNo, TaskId, TaskDesc, Min, Max) -->
+    <TextView
+        android:id="@+id/srNo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="1"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/taskId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="TaskID"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/taskDesc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="TaskDesc"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/min"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Min"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/max"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="Max"
+        android:layout_marginEnd="8dp"/>
+
+    <!-- EditText for ActMin, ActMax, and Remark -->
+    <EditText
+        android:id="@+id/actMin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:hint="ActMin"
+        android:inputType="numberDecimal"
+        android:layout_marginEnd="8dp"/>
+
+    <EditText
+        android:id="@+id/actMax"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:hint="ActMax"
+        android:inputType="numberDecimal"
+        android:layout_marginEnd="8dp"/>
+
+    <EditText
+        android:id="@+id/remark"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:hint="Remark"
+        android:layout_marginEnd="8dp"/>
+
+    <TextView
+        android:id="@+id/time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:text="12:30"/>
+</LinearLayout>

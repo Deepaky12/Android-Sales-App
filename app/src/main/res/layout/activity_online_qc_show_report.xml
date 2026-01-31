@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.OnlineQC_show_report">
+
+    <RelativeLayout
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/qcgradient">
+
+        <!--        <ImageView-->
+        <!--            android:id="@+id/arrow"-->
+        <!--            android:layout_width="50dp"-->
+        <!--            android:layout_height="40dp"-->
+        <!--            android:layout_marginStart="5dp"-->
+        <!--            android:src="@drawable/baseline_keyboard_arrow_left_24"-->
+        <!--            android:tint="@color/blue"-->
+        <!--            android:layout_marginTop="10dp"/>-->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Online QC Report"
+            android:gravity="center"
+            android:layout_marginTop="14dp"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="@color/blue"
+            android:textStyle="bold"/>
+
+
+    </RelativeLayout>
+
+    <AutoCompleteTextView
+        android:id="@+id/qc_entry"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_below="@+id/card"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="10dp"
+        android:background="@drawable/card_edit_black_round_8"
+        android:fontFamily="@font/poppins_regular"
+        android:gravity="center_vertical"
+        android:hint="SEARCH QC ENTRY NO.."
+        android:inputType="text"
+        android:paddingHorizontal="12dp"
+        android:textColor="@color/black"
+        android:textColorHint="@color/grey"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/click"
+        android:layout_width="120dp"
+        android:layout_height="37dp"
+        android:layout_below="@+id/qc_entry"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="10dp"
+        android:layout_centerInParent="true"
+        android:text="Generate"
+        android:background="@drawable/qcbtn"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="18sp"/>
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/qc_entry"
+        android:layout_marginTop="20dp"
+        android:layout_centerInParent="true"
+       android:visibility="gone"
+        android:indeterminate="true" />
+
+
+</RelativeLayout>

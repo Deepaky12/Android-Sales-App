@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ONLINEQC.QCTRIALACT">
+
+<!--    <androidx.core.widget.NestedScrollView-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content">-->
+
+<!--        <LinearLayout-->
+<!--            android:layout_width="match_parent"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:orientation="vertical">-->
+
+<!--            <RelativeLayout-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="wrap_content">-->
+
+<!--                <ImageView-->
+<!--                    android:id="@+id/add_image"-->
+<!--                    android:layout_width="32dp"-->
+<!--                    android:layout_height="32dp"-->
+<!--                    android:layout_marginTop="8dp"-->
+<!--                    android:layout_marginEnd="8dp"-->
+<!--                    android:layout_marginStart="20dp"-->
+<!--                    android:src="@drawable/add" />-->
+
+<!--                <ImageView-->
+<!--                    android:id="@+id/invoice_btn"-->
+<!--                    android:layout_width="32dp"-->
+<!--                    android:layout_height="32dp"-->
+<!--                    android:layout_marginTop="8dp"-->
+<!--                    android:layout_toRightOf="@+id/add_image"-->
+<!--                    android:src="@drawable/open_list" />-->
+
+<!--                <TextView-->
+<!--                    android:id="@+id/forgedEntryIdTextView"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_marginStart="10dp"-->
+<!--                    android:layout_marginTop="15dp"-->
+<!--                    android:layout_toRightOf="@+id/invoice_btn"-->
+<!--                    android:fontFamily="sans-serif"-->
+<!--                    android:text=""-->
+<!--                    android:textColor="@color/black"-->
+<!--                    android:textSize="17sp" />-->
+
+<!--                <LinearLayout-->
+<!--                    android:id="@+id/row"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="match_parent"-->
+<!--                    android:orientation="vertical"-->
+<!--                    android:layout_below="@+id/invoice_btn"-->
+<!--                    android:layout_margin="5dp">-->
+
+<!--                    &lt;!&ndash; Scrollable Table Layout &ndash;&gt;-->
+<!--                    <HorizontalScrollView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="match_parent">-->
+
+<!--                        <TableLayout-->
+<!--                            android:id="@+id/tableLayout"-->
+<!--                            android:layout_width="wrap_content"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:stretchColumns="1"-->
+<!--                            android:divider="@android:color/black"-->
+<!--                            android:showDividers="middle">-->
+
+<!--                            &lt;!&ndash; Table Header Row (Hardcoded in XML) &ndash;&gt;-->
+<!--                            <TableRow>-->
+<!--                                <TextView-->
+<!--                                    android:text="SrNo"-->
+<!--                                    android:padding="8dp"-->
+<!--                                    android:background="@drawable/border_style" />-->
+<!--                                <TextView-->
+<!--                                    android:text="TaskID"-->
+<!--                                    android:padding="8dp"-->
+<!--                                    android:background="@drawable/border_style" />-->
+<!--                                <TextView-->
+<!--                                    android:text="TaskDesc"-->
+<!--                                    android:padding="8dp"-->
+<!--                                    android:background="@drawable/border_style" />-->
+<!--                                <TextView-->
+<!--                                    android:text="Min"-->
+<!--                                    android:padding="8dp"-->
+<!--                                    android:background="@drawable/border_style" />-->
+<!--                                <TextView-->
+<!--                                    android:text="Max"-->
+<!--                                    android:padding="8dp"-->
+<!--                                    android:background="@drawable/border_style" />-->
+<!--                                <TextView-->
+<!--                                    android:text="ActMin"-->
+<!--                                    android:padding="8dp"-->
+<!--                                    android:background="@drawable/border_style" />-->
+<!--                                <TextView-->
+<!--                                    android:text="ActMax"-->
+<!--                                    android:padding="8dp"-->
+<!--                                    android:background="@drawable/border_style" />-->
+<!--                                <TextView-->
+<!--                                    android:text="Remark"-->
+<!--                                    android:padding="8dp"-->
+<!--                                    android:background="@drawable/border_style" />-->
+<!--                                <TextView-->
+<!--                                    android:text="Time"-->
+<!--                                    android:padding="8dp"-->
+<!--                                    android:background="@drawable/border_style" />-->
+<!--                            </TableRow>-->
+
+<!--                        </TableLayout>-->
+<!--                    </HorizontalScrollView>-->
+
+<!--                </LinearLayout>-->
+
+<!--                <TextView-->
+<!--                    android:id="@+id/textViewData"-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:text="Loading data..."-->
+<!--                    android:layout_below="@+id/row"-->
+<!--                    android:layout_marginTop="20dp"-->
+<!--                    android:textSize="16sp" />-->
+
+<!--                <Button-->
+<!--                    android:id="@+id/save_btn"-->
+<!--                    android:layout_width="150dp"-->
+<!--                    android:layout_height="35dp"-->
+<!--                    android:layout_below="@+id/textViewData"-->
+<!--                    android:layout_marginTop="10dp"-->
+<!--                    android:layout_marginStart="10dp"-->
+<!--                    android:layout_centerInParent="true"-->
+<!--                    android:text="save"-->
+<!--                    android:background="@drawable/qcbtn"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:textStyle="bold"-->
+<!--                    android:textSize="18sp"/>-->
+
+<!--                <Button-->
+<!--                    android:id="@+id/update_btn"-->
+<!--                    android:layout_width="150dp"-->
+<!--                    android:layout_height="35dp"-->
+<!--                    android:layout_below="@+id/row"-->
+<!--                    android:layout_marginTop="10dp"-->
+<!--                    android:layout_marginStart="10dp"-->
+<!--                    android:layout_centerInParent="true"-->
+<!--                    android:text="Update"-->
+<!--                    android:background="@drawable/qcbtn"-->
+<!--                    android:textColor="@color/white"-->
+<!--                    android:visibility="gone"-->
+<!--                    android:textStyle="bold"-->
+<!--                    android:textSize="18sp"/>-->
+
+<!--            </RelativeLayout>-->
+
+<!--        </LinearLayout>-->
+
+<!--    </androidx.core.widget.NestedScrollView>-->
+
+<!--    <ImageView-->
+<!--        android:id="@+id/add_cust_image"-->
+<!--        android:layout_width="32dp"-->
+<!--        android:layout_height="32dp"-->
+<!--        android:layout_marginTop="23dp"-->
+<!--        android:layout_toRightOf="@+id/customer_image"-->
+<!--        android:src="@drawable/add" />-->
+
+<!--    <ImageView-->
+<!--        android:id="@+id/imageView"-->
+<!--        android:layout_width="40dp"-->
+<!--        android:layout_height="40dp"-->
+<!--        android:layout_marginTop="20dp"-->
+<!--        android:layout_marginStart="5dp"-->
+<!--        android:layout_toRightOf="@+id/add_cust_image"-->
+<!--        android:clickable="true"-->
+<!--        android:focusable="true"-->
+<!--        android:src="@drawable/photo" />-->
+
+<!--    <ImageView-->
+<!--        android:id="@+id/preview_photo"-->
+<!--        android:layout_width="40dp"-->
+<!--        android:layout_height="40dp"-->
+<!--        android:layout_toRightOf="@+id/imageView"-->
+<!--        android:layout_marginStart="5dp"-->
+<!--        android:layout_marginTop="20dp"-->
+<!--        android:src="@drawable/preview" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/texts"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:layout_below="@+id/preview_photo"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginTop="10dp"-->
+<!--        android:layout_marginEnd="10dp"-->
+<!--        android:text="" />-->
+
+    <Button
+        android:id="@+id/btnFetchImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Fetch Image" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"/>
+
+
+</LinearLayout>
+

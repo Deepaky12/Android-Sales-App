@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.TC_ACTIVITY">
+
+    <RelativeLayout
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/new_gradient">
+
+        <ImageView
+            android:id="@+id/arrow"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="5dp"
+            android:src="@drawable/baseline_keyboard_arrow_left_24"
+            android:tint="@color/white"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="TC Reports"
+            android:gravity="center"
+            android:layout_marginTop="14dp"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="@color/white"
+            android:textStyle="bold"/>
+
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/card">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Radio Buttons -->
+            <RadioGroup
+                android:id="@+id/radioGroup"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/radioButton1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="Batch Wise TC" />
+
+                <RadioButton
+                    android:id="@+id/radioButton2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Invoice Wise" />
+
+                <RadioButton
+                    android:id="@+id/radioButton3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Customer Wise" />
+            </RadioGroup>
+
+            <!-- Layout for Option 1 -->
+            <LinearLayout
+                android:id="@+id/layoutOption1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                android:layout_marginTop="20dp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:id="@+id/customer_care"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Batch No."
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/batch_box"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/customer_care"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:hint="Select Batch No."
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+                    <Button
+                        android:id="@+id/batch_btn"
+                        android:layout_width="120dp"
+                        android:layout_height="48dp"
+                        android:layout_below="@+id/batch_box"
+                        android:layout_centerInParent="true"
+                        android:layout_marginTop="50dp"
+                        android:background="@drawable/button_rounded_background"
+                        android:text="show"
+                        android:textColor="@color/white"
+                        android:textSize="18sp" />
+
+                    <ProgressBar
+                        android:id="@+id/progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/customer_care"
+                        android:layout_marginTop="10dp"
+                        android:visibility="gone"
+                        android:layout_centerInParent="true" />
+
+                    <ProgressBar
+                        android:id="@+id/batch_progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/batch_box"
+                        android:visibility="gone"
+                        android:layout_marginTop="50dp"
+                        android:layout_centerInParent="true" />
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+            <!-- Layout for Option 2 -->
+            <LinearLayout
+                android:id="@+id/layoutOption2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="20dp"
+                android:visibility="gone"
+                >
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/invoice_1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="27dp"
+                        android:fontFamily="sans-serif"
+                        android:text="From INV"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/invoice1_box"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/invoice_1"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/invoice_2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="120dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_toRightOf="@+id/invoice_1"
+                        android:fontFamily="sans-serif"
+                        android:text="To INV"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/invoice2_box"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/invoice_2"
+                        android:layout_marginStart="75dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_toRightOf="@+id/invoice1_box"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+                    <Button
+                        android:id="@+id/invoice_btn"
+                        android:layout_width="120dp"
+                        android:layout_height="48dp"
+                        android:layout_below="@+id/invoice2_box"
+                        android:layout_centerInParent="true"
+                        android:layout_marginTop="50dp"
+                        android:background="@drawable/button_rounded_background"
+                        android:text="show"
+                        android:textColor="@color/white"
+                        android:textSize="18sp" />
+
+                    <ProgressBar
+                        android:id="@+id/progressBars"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/invoice_1"
+                        android:layout_marginTop="10dp"
+                        android:visibility="gone"
+                        android:layout_centerInParent="true" />
+
+                    <ProgressBar
+                        android:id="@+id/invoice_progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/invoice2_box"
+                        android:layout_marginTop="50dp"
+                       android:visibility="gone"
+                        android:layout_centerInParent="true" />
+
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+            <!-- Layout for Option 3 -->
+            <LinearLayout
+                android:id="@+id/layoutOption3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/customer_name"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="Customer ID"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/cust_name_box"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/customer_name"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:hint="Select Customer ID"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+                    <ProgressBar
+                        android:id="@+id/cust_progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/customer_name"
+                        android:layout_centerInParent="true"
+                        android:visibility="gone"
+                        android:layout_marginTop="5dp"/>
+
+                    <TextView
+                        android:id="@+id/invoicecust_1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginEnd="27dp"
+                        android:fontFamily="sans-serif"
+                        android:layout_below="@+id/cust_name_box"
+                        android:text="From INV"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/invoicecust1_box"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/invoicecust_1"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/invoicecust_2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="120dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_toRightOf="@+id/invoicecust_1"
+                        android:layout_below="@+id/cust_name_box"
+                        android:fontFamily="sans-serif"
+                        android:text="To INV"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/invoicecust2_box"
+                        android:layout_width="150dp"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/invoicecust_2"
+                        android:layout_marginStart="75dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_toRightOf="@+id/invoicecust1_box"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+                    <ProgressBar
+                        android:id="@+id/custinv_progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/invoicecust_2"
+                        android:layout_centerInParent="true"
+                       android:visibility="gone"
+                        android:layout_marginTop="5dp"/>
+
+                    <Button
+                        android:id="@+id/custwise_btn"
+                        android:layout_width="120dp"
+                        android:layout_height="48dp"
+                        android:layout_below="@+id/invoicecust2_box"
+                        android:layout_centerInParent="true"
+                        android:layout_marginTop="50dp"
+                        android:background="@drawable/button_rounded_background"
+                        android:text="show"
+                        android:textColor="@color/white"
+                        android:textSize="18sp" />
+
+                    <ProgressBar
+                        android:id="@+id/finalcust_progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/invoicecust2_box"
+                        android:layout_centerInParent="true"
+                       android:visibility="gone"
+                        android:layout_marginTop="50dp"/>
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

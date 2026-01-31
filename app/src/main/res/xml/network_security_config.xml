@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Allow cleartext traffic for 172.16.1.110 -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">172.16.1.110</domain>
+    </domain-config>
+
+    <!-- Allow cleartext traffic for 172.16.2.113 -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">172.16.2.82</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true"> 172.16.1.11</domain>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">114.143.151.6</domain>
+    </domain-config>
+
+<!--    <domain-config cleartextTrafficPermitted="true">-->
+<!--        <domain includeSubdomains="true">aplhome.info</domain>-->
+<!--    </domain-config>-->
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">aplhome.info</domain>
+        <trust-anchors>
+            <certificates src="@raw/aplhome_info" />
+        </trust-anchors>
+    </domain-config>
+
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">172.16.1.106</domain>
+    </domain-config>
+
+</network-security-config>
+
+    <!--    aplhome.info-->
+
+<!--    172.16.1.11 for HO-->
+    

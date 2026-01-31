@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.Admin_Activity">
+
+    <RelativeLayout
+        android:id="@+id/card"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/new_gradient">
+
+        <ImageView
+            android:id="@+id/arrow"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_marginStart="5dp"
+            android:src="@drawable/baseline_keyboard_arrow_left_24"
+            android:tint="@color/white"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Admin Registeration"
+            android:gravity="center"
+            android:layout_marginTop="14dp"
+            android:textSize="20sp"
+            android:fontFamily="@font/poppins_semibold"
+            android:textColor="@color/white"
+            android:textStyle="bold"/>
+
+    </RelativeLayout>
+
+<!--    <TextView-->
+<!--        android:id="@+id/sprcuid"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="SPRCUID"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:layout_below="@+id/card"-->
+<!--        android:textSize="18sp"-->
+<!--        android:fontFamily="sans-serif"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginTop="20dp"/>-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/sprcuid_box"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="45dp"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:paddingHorizontal="12dp"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginEnd="10dp"-->
+<!--        android:maxLength="7"-->
+<!--        android:layout_below="@+id/sprcuid"-->
+<!--        android:background="@drawable/card_edit_black_round_8"-->
+<!--        android:textSize="16sp"-->
+<!--        android:hint="Enter SPRCUID"-->
+<!--        android:fontFamily="@font/poppins_regular"-->
+<!--        android:gravity="center_vertical"-->
+<!--        android:textColorHint="@color/grey"-->
+<!--        android:inputType="text"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/name"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Name"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:layout_below="@+id/sprcuid_box"-->
+<!--        android:textSize="18sp"-->
+<!--        android:fontFamily="sans-serif"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginTop="20dp"/>-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/name_box"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="45dp"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:paddingHorizontal="12dp"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginEnd="10dp"-->
+<!--        android:layout_below="@+id/name"-->
+<!--        android:background="@drawable/card_edit_black_round_8"-->
+<!--        android:textSize="16sp"-->
+<!--        android:hint="Enter Name"-->
+<!--        android:fontFamily="@font/poppins_regular"-->
+<!--        android:gravity="center_vertical"-->
+<!--        android:textColorHint="@color/grey"-->
+<!--        android:inputType="textPersonName"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/password"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Password"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:layout_below="@+id/name_box"-->
+<!--        android:textSize="18sp"-->
+<!--        android:fontFamily="sans-serif"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginTop="20dp"/>-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/password_box"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="45dp"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:paddingHorizontal="12dp"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginEnd="10dp"-->
+<!--        android:layout_below="@+id/password"-->
+<!--        android:background="@drawable/card_edit_black_round_8"-->
+<!--        android:textSize="16sp"-->
+<!--        android:hint="e.g: xyz"-->
+<!--        android:maxLength="8"-->
+<!--        android:fontFamily="@font/poppins_regular"-->
+<!--        android:gravity="center_vertical"-->
+<!--        android:textColorHint="@color/grey"-->
+<!--        android:inputType="textPassword"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/mob_no"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Mobile No."-->
+<!--        android:textColor="@color/black"-->
+<!--        android:layout_below="@+id/password_box"-->
+<!--        android:textSize="18sp"-->
+<!--        android:fontFamily="sans-serif"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginTop="20dp"/>-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/mobno_box"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="45dp"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:paddingHorizontal="12dp"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginEnd="10dp"-->
+<!--        android:layout_below="@+id/mob_no"-->
+<!--        android:background="@drawable/card_edit_black_round_8"-->
+<!--        android:textSize="16sp"-->
+<!--        android:hint="Enter Mobile No."-->
+<!--        android:fontFamily="@font/poppins_regular"-->
+<!--        android:maxLength="10"-->
+<!--        android:gravity="center_vertical"-->
+<!--        android:textColorHint="@color/grey"-->
+<!--        android:inputType="number"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/area"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="Area"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:layout_below="@+id/mobno_box"-->
+<!--        android:textSize="18sp"-->
+<!--        android:fontFamily="sans-serif"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginTop="20dp"/>-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/area_box"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="45dp"-->
+<!--        android:textColor="@color/black"-->
+<!--        android:paddingHorizontal="12dp"-->
+<!--        android:layout_marginStart="10dp"-->
+<!--        android:layout_marginEnd="10dp"-->
+<!--        android:layout_below="@+id/area"-->
+<!--        android:background="@drawable/card_edit_black_round_8"-->
+<!--        android:textSize="16sp"-->
+<!--        android:fontFamily="@font/poppins_regular"-->
+<!--        android:gravity="center_vertical"-->
+<!--        android:textColorHint="@color/grey"-->
+<!--        android:inputType="text"-->
+<!--        android:layout_marginTop="8dp"-->
+<!--        android:maxLength="20"-->
+<!--        />-->
+
+    <Button
+        android:id="@+id/btn"
+        android:layout_width="170dp"
+        android:layout_height="48dp"
+        android:text="Submit"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="50dp"
+        android:textSize="18sp"
+        android:textColor="@color/white"
+        android:background="@drawable/button_rounded_background"
+        android:layout_marginBottom="10dp"/>
+
+    <ProgressBar
+        android:id="@+id/progress_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginTop="50dp"
+        android:visibility="gone"
+        /> <!-- Initially hidden -->
+
+
+</RelativeLayout>

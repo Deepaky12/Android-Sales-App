@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_margin="10dp"
+        android:elevation="8dp"
+        app:cardCornerRadius="7dp"
+        android:backgroundTint="#F6F5F5">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/brandId"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+                android:layout_toRightOf="@+id/brandDesc"
+                android:text=""
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/brandDesc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="10dp"
+                android:text=""
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/category"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/brandDesc"
+                android:layout_marginStart="10dp"
+                android:layout_marginTop="15dp"
+                android:text=""
+                android:textSize="14sp" />
+
+            <!-- Replace Button with ImageView for remove action -->
+            <ImageView
+                android:id="@+id/removeButton"
+                android:layout_width="45dp"
+                android:layout_height="45dp"
+                android:src="@drawable/close"
+                android:layout_alignParentEnd="true"
+                android:contentDescription="Remove"
+                android:padding="8dp" />
+
+
+        </RelativeLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

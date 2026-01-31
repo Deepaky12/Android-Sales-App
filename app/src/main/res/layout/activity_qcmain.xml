@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/qcgradient"
+    tools:context=".ONLINEQC.QCMainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/card"
+            android:layout_width="match_parent"
+            android:layout_height="55dp">
+
+<!--            <ImageView-->
+<!--                android:id="@+id/img"-->
+<!--                android:layout_width="80dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginStart="5dp"-->
+<!--                android:src="@drawable/qcspalsh"-->
+<!--                />-->
+
+            <TextView
+                android:id="@+id/features"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Welcome"
+                android:layout_marginStart="5dp"
+                android:fontFamily="@font/poppins_semibold"
+                android:layout_marginTop="10dp"
+                android:textColor="#1470BA"
+                android:textSize="22sp"/>
+
+            <TextView
+                android:id="@+id/user"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="User"
+                android:fontFamily="@font/poppins_semibold"
+                android:layout_toRightOf="@+id/features"
+                android:layout_marginTop="10dp"
+                android:layout_marginStart="8dp"
+                android:textColor="#1470BA"
+                android:textSize="22sp"/>
+
+            <Button
+                android:id="@+id/qc_logout_button"
+                android:layout_width="80dp"
+                android:layout_height="35dp"
+                android:layout_toRightOf="@+id/user"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:layout_marginStart="15dp"
+                android:background="@drawable/button_rounded_background"
+                android:text="Logout" />
+
+        </RelativeLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/mains"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/img_card"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginTop="10dp"
+                        app:cardCornerRadius="8dp">
+
+                        <ViewFlipper
+                            android:id="@+id/viewFlipper"
+                            android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:inAnimation="@anim/slide_in_right"
+                            android:outAnimation="@anim/slide_out_left"
+                            android:flipInterval="2000"
+                            android:autoStart="true">
+
+<!--                            <ImageView-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:scaleType="fitXY"-->
+<!--                                android:src="@drawable/qcspalsh" />-->
+
+<!--                            <ImageView-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:scaleType="fitXY"-->
+<!--                                android:src="@drawable/allbolt" />-->
+
+<!--                            <ImageView-->
+<!--                                android:layout_width="match_parent"-->
+<!--                                android:layout_height="match_parent"-->
+<!--                                android:scaleType="fitXY"-->
+<!--                                android:src="@drawable/nut_bolt" />-->
+
+                        </ViewFlipper>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <TextView
+                        android:id="@+id/operations"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/img_card"
+                        android:text="Online QC"
+                        android:gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:textSize="23sp"
+                        android:textColor="#1470BA"
+                        android:fontFamily="@font/poppins_semibold"/>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/card_1"
+                        android:layout_width="165dp"
+                        android:layout_height="115dp"
+                        android:layout_below="@+id/card_3"
+                        app:cardCornerRadius="8dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        android:background="@drawable/main_screen_gradient">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            >
+
+                            <ImageView
+                                android:id="@+id/cash"
+                                android:layout_width="35dp"
+                                android:layout_height="35dp"
+                                android:src="@drawable/raw_materials"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="12dp"/>
+
+                            <TextView
+                                android:id="@+id/cards"
+                                android:layout_width="150dp"
+                                android:layout_height="80dp"
+                                android:layout_centerHorizontal="true"
+                                android:text="Raw\nMaterial"
+                                android:textSize="17sp"
+                                android:layout_below="@+id/cash"
+                                android:layout_marginTop="10dp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:textAlignment="center"
+                                android:textColor="@color/black" />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/card_2"
+                        android:layout_width="165dp"
+                        android:layout_height="115dp"
+                        android:layout_below="@+id/operations"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginEnd="10dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_marginStart="38dp"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        android:background="@drawable/main_screen_gradient">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            >
+
+                            <ImageView
+                                android:id="@+id/sales"
+                                android:layout_width="35dp"
+                                android:layout_height="35dp"
+                                android:src="@drawable/nails"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="14dp"/>
+
+                            <TextView
+                                android:id="@+id/sales_1"
+                                android:layout_width="150dp"
+                                android:layout_height="80dp"
+                                android:layout_centerHorizontal="true"
+                                android:text="Screw\nForging"
+                                android:textSize="17sp"
+                                android:layout_below="@+id/sales"
+                                android:layout_marginTop="8dp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:textAlignment="center"
+                                android:textColor="@color/black" />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/card_3"
+                        android:layout_width="165dp"
+                        android:layout_height="115dp"
+                        android:layout_below="@+id/operations"
+                        app:cardCornerRadius="8dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        android:background="@drawable/main_screen_gradient">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            >
+
+                            <ImageView
+                                android:id="@+id/dealer"
+                                android:layout_width="35dp"
+                                android:layout_height="35dp"
+                                android:src="@drawable/nut_bolts"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="14dp"/>
+
+                            <TextView
+                                android:id="@+id/dealer_1"
+                                android:layout_width="150dp"
+                                android:layout_height="80dp"
+                                android:layout_centerHorizontal="true"
+                                android:text="Bolt/Screw Forging"
+                                android:textSize="17sp"
+                                android:layout_below="@+id/dealer"
+                                android:layout_marginTop="8dp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:textAlignment="center"
+                                android:textColor="@color/black" />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/card_4"
+                        android:layout_width="165dp"
+                        android:layout_height="115dp"
+                        android:layout_below="@+id/card_2"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginEnd="10dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_marginStart="38dp"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        android:background="@drawable/main_screen_gradient">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            >
+
+                            <ImageView
+                                android:id="@+id/order"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:src="@drawable/wire"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="12dp"/>
+
+                            <TextView
+                                android:id="@+id/order_1"
+                                android:layout_width="150dp"
+                                android:layout_height="80dp"
+                                android:layout_centerHorizontal="true"
+                                android:text="Wire\nDrawing"
+                                android:textSize="17sp"
+                                android:layout_below="@+id/order"
+                                android:layout_marginTop="10dp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:textAlignment="center"
+                                android:textColor="@color/black" />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/card_5"
+                        android:layout_width="165dp"
+                        android:layout_height="115dp"
+                        android:layout_below="@+id/card_1"
+                        app:cardCornerRadius="8dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        android:background="@drawable/main_screen_gradient">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            >
+
+                            <ImageView
+                                android:id="@+id/report"
+                                android:layout_width="32dp"
+                                android:layout_height="32dp"
+                                android:src="@drawable/furnace"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="12dp"/>
+
+                            <TextView
+                                android:id="@+id/report_1"
+                                android:layout_width="150dp"
+                                android:layout_height="80dp"
+                                android:layout_centerHorizontal="true"
+                                android:text="Wire\nAnnealing"
+                                android:textSize="16sp"
+                                android:layout_below="@+id/report"
+                                android:layout_marginTop="10dp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:textAlignment="center"
+                                android:textColor="@color/black" />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/card_6"
+                        android:layout_width="165dp"
+                        android:layout_height="115dp"
+                        android:layout_below="@+id/card_4"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginEnd="10dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_marginStart="38dp"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        android:background="@drawable/main_screen_gradient">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            >
+
+                            <ImageView
+                                android:id="@+id/ledger"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:src="@drawable/threading"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="18dp"/>
+
+                            <TextView
+                                android:id="@+id/ledger_1"
+                                android:layout_width="150dp"
+                                android:layout_height="80dp"
+                                android:layout_centerHorizontal="true"
+                                android:text="Threading"
+                                android:textSize="17sp"
+                                android:layout_below="@+id/ledger"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:textAlignment="center"
+                                android:textColor="@color/black" />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/card_7"
+                        android:layout_width="165dp"
+                        android:layout_height="115dp"
+                        android:layout_below="@+id/card_5"
+                        app:cardCornerRadius="8dp"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        android:background="@drawable/main_screen_gradient">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            >
+
+                            <ImageView
+                                android:id="@+id/stock"
+                                android:layout_width="40dp"
+                                android:layout_height="40dp"
+                                android:src="@drawable/hex_nut"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="18dp"/>
+
+                            <TextView
+                                android:id="@+id/stock_1"
+                                android:layout_width="150dp"
+                                android:layout_height="80dp"
+                                android:layout_centerHorizontal="true"
+                                android:text="Tapping"
+                                android:textSize="17sp"
+                                android:layout_below="@+id/stock"
+                                android:layout_marginTop="15dp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:textAlignment="center"
+                                android:textColor="@color/black" />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/card_8"
+                        android:layout_width="165dp"
+                        android:layout_height="115dp"
+                        android:layout_below="@+id/card_6"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginEnd="10dp"
+                        app:cardCornerRadius="8dp"
+                        android:layout_marginStart="38dp"
+                        android:layout_marginTop="20dp"
+                        app:cardBackgroundColor="@android:color/transparent"
+                        android:background="@drawable/main_screen_gradient">
+
+                        <RelativeLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            >
+
+                            <ImageView
+                                android:id="@+id/salesperson"
+                                android:layout_width="35dp"
+                                android:layout_height="35dp"
+                                android:src="@drawable/nuts"
+                                android:layout_centerHorizontal="true"
+                                android:layout_marginTop="12dp"/>
+
+                            <TextView
+                                android:id="@+id/salesperson_1"
+                                android:layout_width="150dp"
+                                android:layout_height="80dp"
+                                android:layout_centerHorizontal="true"
+                                android:text="Nut\nForging"
+                                android:textSize="17sp"
+                                android:layout_below="@+id/salesperson"
+                                android:layout_marginTop="10dp"
+                                android:fontFamily="@font/poppins_regular"
+                                android:textAlignment="center"
+                                android:textColor="@color/black" />
+
+                        </RelativeLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+                </RelativeLayout>
+
+            </LinearLayout>
+
+        </androidx.core.widget.NestedScrollView>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,91 @@
+<!-- item_invoice.xml -->
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="370dp"
+        android:layout_height="110dp"
+        android:layout_margin="5dp"
+        android:backgroundTint="#F1F1F1"
+        android:elevation="8dp"
+        app:cardElevation="4dp"
+        app:cardCornerRadius="8dp">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/cancel"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:src="@drawable/close"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="10dp"/>
+
+            <ImageView
+                android:id="@+id/edit"
+                android:layout_width="25dp"
+                android:layout_height="25dp"
+                android:src="@drawable/edit"
+                android:layout_alignParentEnd="true"
+                android:layout_marginEnd="50dp"/>
+
+            <TextView
+                android:id="@+id/invoiceIdTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:textSize="15sp"
+                android:layout_marginStart="10dp"
+                android:text="Invoice ID:" />
+
+            <TextView
+                android:id="@+id/outstandingAmountTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/invoiceIdTextView"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="5dp"
+                android:textSize="15sp"
+                android:layout_marginEnd="10dp"
+                android:text="Outstanding Amount:" />
+
+            <TextView
+                android:id="@+id/invoiceDateTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_marginTop="30dp"
+                android:layout_marginEnd="10dp"
+                android:textSize="15sp"
+                android:text="Invoice Date:" />
+
+            <TextView
+                android:id="@+id/paymentAmountTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/invoiceIdTextView"
+                android:layout_marginStart="10dp"
+                android:textSize="15sp"
+                android:layout_marginTop="5dp"
+                android:text="Invoice Net Weight:" />
+
+            <TextView
+                android:id="@+id/invoiceNetWeightTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/outstandingAmountTextView"
+                android:textSize="15sp"
+                android:layout_marginTop="5dp"
+                android:layout_marginStart="10dp"
+                android:text="Payment Amount:" />
+
+        </RelativeLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    </RelativeLayout>

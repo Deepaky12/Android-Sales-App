@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activity.ReportActivity">
+
+    <LinearLayout
+        android:id="@+id/full_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RelativeLayout
+            android:id="@+id/card"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/new_gradient">
+
+            <ImageView
+                android:id="@+id/arrow"
+                android:layout_width="50dp"
+                android:layout_height="40dp"
+                android:layout_marginStart="5dp"
+                android:src="@drawable/baseline_keyboard_arrow_left_24"
+                android:tint="@color/white"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:id="@+id/stock"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Stock Report"
+                android:layout_toRightOf="@+id/arrow"
+                android:layout_marginStart="20dp"
+                android:layout_marginTop="14dp"
+                android:textSize="20sp"
+                android:fontFamily="@font/poppins_semibold"
+                android:textColor="@color/white"
+                android:textStyle="bold"/>
+
+            <Button
+                android:id="@+id/reset"
+                android:layout_width="100dp"
+                android:layout_height="40dp"
+              android:layout_toRightOf="@+id/stock"
+                android:layout_marginStart="40dp"
+                android:layout_marginTop="10dp"
+                android:text="reset"
+                android:background="@drawable/button_rounded_background"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="18sp"/>
+
+        </RelativeLayout>
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/customer_care"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="From Item No"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/form_item_no"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/customer_care"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:hint="Select From Item"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/toitemno"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_below="@+id/form_item_no"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:text="To Item No"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+                    <AutoCompleteTextView
+                        android:id="@+id/to_item_no"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:layout_below="@+id/toitemno"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:hint="Select To Item"
+                        android:inputType="text"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/agent"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="20dp"
+                        android:fontFamily="sans-serif"
+                        android:layout_below="@+id/to_item_no"
+                        android:text="Location"
+                        android:textColor="@color/black"
+                        android:textSize="18sp" />
+
+<!--                    <AutoCompleteTextView-->
+<!--                        android:id="@+id/customer_loc_box"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="45dp"-->
+<!--                        android:layout_marginStart="10dp"-->
+<!--                        android:layout_marginTop="8dp"-->
+<!--                        android:layout_below="@+id/agent"-->
+<!--                        android:layout_marginEnd="10dp"-->
+<!--                        android:background="@drawable/card_edit_black_round_8"-->
+<!--                        android:fontFamily="@font/poppins_regular"-->
+<!--                        android:gravity="center_vertical"-->
+<!--                        android:hint="Select Location"-->
+<!--                        android:inputType="text"-->
+<!--                        android:paddingHorizontal="12dp"-->
+<!--                        android:textColor="@color/black"-->
+<!--                        android:textColorHint="@color/grey"-->
+<!--                        android:textSize="16sp" />-->
+
+                    <Spinner
+                        android:id="@+id/loc_spinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_below="@+id/agent"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="8dp"
+                        android:layout_marginEnd="10dp"
+                        android:background="@drawable/card_edit_black_round_8"
+                        android:fontFamily="@font/poppins_regular"
+                        android:gravity="center_vertical"
+                        android:hint="Select Loc"
+                        android:textColor="@color/black"
+                        android:textColorHint="@color/grey"
+                        android:textSize="15sp" />
+
+                    <Button
+                        android:id="@+id/btns"
+                        android:layout_width="140dp"
+                        android:layout_height="50dp"
+                        android:layout_below="@+id/loc_spinner"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="10dp"
+                        android:text="Show stock"
+                        android:background="@drawable/button_rounded_background"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:textSize="18sp"/>
+
+                    <Button
+                        android:id="@+id/btnViewPdf"
+                        android:layout_width="170dp"
+                        android:layout_height="50dp"
+                        android:layout_marginTop="20dp"
+                        android:layout_below="@+id/btns"
+                        android:layout_centerInParent="true"
+                        android:text="View Report"
+                        android:background="@drawable/button_rounded_background"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                        android:visibility="gone"
+                        android:textSize="18sp"/>
+
+
+                    <!--                    <androidx.core.widget.NestedScrollView-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_below="@+id/btn"-->
+<!--                        android:layout_margin="10dp">-->
+
+<!--                        <LinearLayout-->
+<!--                            android:layout_width="match_parent"-->
+<!--                            android:layout_height="wrap_content"-->
+<!--                            android:orientation="vertical">-->
+
+<!--                    <EditText-->
+<!--                      -->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="45dp"-->
+<!--                        android:layout_below="@+id/btns"-->
+<!--                        android:layout_marginStart="10dp"-->
+<!--                        android:layout_marginTop="8dp"-->
+<!--                        android:layout_marginEnd="10dp"-->
+<!--                        android:background="@drawable/card_edit_black_round_8"-->
+<!--                        android:hint="Search by Item no or Item name"-->
+<!--                        android:inputType="text"-->
+<!--                        android:paddingHorizontal="12dp"-->
+<!--                        android:textColor="@color/black"-->
+<!--                        android:textColorHint="@color/grey"-->
+<!--                        android:textSize="17sp" />-->
+
+<!--                    <EditText-->
+<!--                        android:id="@+id/et_filter"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="45dp"-->
+<!--                        android:layout_marginTop="5dp"-->
+<!--                        android:layout_marginStart="10dp"-->
+<!--                        android:paddingStart="10dp"-->
+<!--                        android:layout_marginEnd="10dp"-->
+<!--                        android:layout_below="@+id/btns"-->
+<!--                        android:background="@drawable/card_edit_black_round_8"-->
+<!--                        android:hint="Search by item no or item name"-->
+<!--                        android:drawableStart="@drawable/search"-->
+<!--                     />-->
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical"
+                        android:padding="16dp"
+                        android:layout_below="@+id/btnViewPdf">
+
+                        <!-- HorizontalScrollView for Header -->
+                        <HorizontalScrollView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:scrollbars="horizontal">
+
+                            <TableLayout
+                                android:id="@+id/tableLayout"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:stretchColumns="1">
+                                <!-- Header will be added dynamically here -->
+                                <!-- Data rows will be added below the header -->
+                            </TableLayout>
+
+                        </HorizontalScrollView>
+
+
+                        <!-- HorizontalScrollView for Data -->
+                        <HorizontalScrollView
+                            android:id="@+id/data_scroll_view"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:scrollbars="horizontal">
+
+                            <TableLayout
+                                android:id="@+id/tableDataLayout"
+                                android:layout_width="wrap_content"
+                                android:layout_height="match_parent">
+                                <!-- Data rows will be added dynamically -->
+                            </TableLayout>
+                        </HorizontalScrollView>
+
+                    </LinearLayout>
+
+                    <ProgressBar
+                        android:id="@+id/progressBars"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/loc_spinner"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginStart="90dp"
+                        android:visibility="gone"
+                       />
+
+                    <!-- The Download Report Button (hidden by default) -->
+                    <Button
+                        android:id="@+id/btn"
+                        android:layout_width="100dp"
+                        android:layout_height="50dp"
+                        android:layout_below="@+id/loc_spinner"
+                        android:layout_toRightOf="@+id/btns"
+                        android:layout_centerInParent="true"
+                        android:layout_marginStart="20dp"
+                        android:text="Print"
+                        android:background="@drawable/button_rounded_background"
+                        android:textColor="@color/white"
+                        android:textStyle="bold"
+                       android:visibility="gone"
+                        android:layout_marginTop="10dp"
+                        android:textSize="18sp"/>
+
+                    <ProgressBar
+                        android:id="@+id/progressBar"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_toRightOf="@+id/btns"
+                        android:layout_below="@+id/loc_spinner"
+                        android:layout_centerInParent="true"
+                        android:layout_marginStart="75dp"
+                        android:layout_marginTop="10dp"
+                        android:visibility="gone"
+                       />
+
+<!--                        </LinearLayout>-->
+
+<!--                    </androidx.core.widget.NestedScrollView>-->
+
+                </RelativeLayout>
+
+    </LinearLayout>
+
+    </ScrollView>

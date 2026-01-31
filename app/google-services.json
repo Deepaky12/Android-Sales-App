@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "248301423245",
+    "project_id": "sales-app-2da6d",
+    "storage_bucket": "sales-app-2da6d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:248301423245:android:92b7088d2dd10cb77b70c4",
+        "android_client_info": {
+          "package_name": "com.technos.salesperson"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmnI_nvusDJRDIqU5wHnaWcj4CBc3DZw4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
